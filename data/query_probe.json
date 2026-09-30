@@ -1,0 +1,429 @@
+{
+  "cities": [
+    [
+      "Atlanta",
+      "GA"
+    ],
+    [
+      "Dallas",
+      "TX"
+    ],
+    [
+      "Phoenix",
+      "AZ"
+    ],
+    [
+      "Cleveland",
+      "OH"
+    ],
+    [
+      "Sacramento",
+      "CA"
+    ]
+  ],
+  "cluster_at": 0.8,
+  "min_precision": 0.45,
+  "keep": [
+    "Hardwood Floor Contractors",
+    "Kitchen and Bath Remodeling",
+    "Vinyl Flooring",
+    "Laminate Flooring",
+    "Flooring Contractors",
+    "custom flooring",
+    "Ceramic Tile Contractors",
+    "New Carpets",
+    "Floor Coverings",
+    "Tile and Marble",
+    "Home Additions",
+    "Kitchen Cabinets",
+    "Bathroom Remodelers",
+    "Countertops",
+    "Bathroom Design",
+    "Floor Refinishing",
+    "Basement Finishing",
+    "Floor Installation",
+    "Basement Remodeling",
+    "floor restoration",
+    "Home Renovation",
+    "Rubber Flooring",
+    "Interior Remodeling",
+    "Cabinets",
+    "General Contractor",
+    "Hardwood Floor Maintenance",
+    "carpet installation",
+    "Finish Carpentry",
+    "Floor Removal",
+    "Resurfacing and Refinishing",
+    "Tile Installation",
+    "Remodeling",
+    "Home Improvement",
+    "Floor Resurfacing",
+    "Epoxy Floor Coating",
+    "Remodel Contractors"
+  ],
+  "absorbed": {
+    "Hardwood Floor Contractors": [
+      "floor hardwood",
+      "flooring hardwood"
+    ],
+    "Laminate Flooring": [
+      "Laminate Floors",
+      "carpet flooring"
+    ],
+    "Bathroom Remodelers": [
+      "Bathroom Remodel",
+      "Bathroom Remodeling",
+      "Kitchen Remodel"
+    ],
+    "Floor Refinishing": [
+      "Floor Waxing"
+    ],
+    "Bathroom Design": [
+      "Kitchen Design"
+    ]
+  },
+  "low_precision": [
+    "Tile Contractors",
+    "Interior Contractors",
+    "Whole House Remodeling"
+  ],
+  "dead": [],
+  "stats": {
+    "Flooring Contractors": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.8266666666666667,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "floor hardwood": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.8666666666666667,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "flooring hardwood": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.8533333333333334,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Floor Refinishing": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.76,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "floor restoration": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.72,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Floor Coverings": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.8133333333333334,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "custom flooring": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.8266666666666667,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Vinyl Flooring": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.8533333333333334,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "carpet installation": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.6666666666666666,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "carpet flooring": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.8133333333333334,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Rubber Flooring": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.7066666666666667,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Floor Waxing": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.72,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Bathroom Remodel": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.7866666666666666,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Kitchen Remodel": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.76,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Kitchen and Bath Remodeling": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.8666666666666667,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Bathroom Remodeling": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.7866666666666666,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Remodel Contractors": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.4666666666666667,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Tile Contractors": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.41333333333333333,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Ceramic Tile Contractors": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.8266666666666667,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Floor Installation": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.7466666666666667,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Hardwood Floor Contractors": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.8933333333333333,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Laminate Flooring": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.84,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Laminate Floors": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.84,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Floor Removal": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.6533333333333333,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Floor Resurfacing": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.5733333333333334,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "New Carpets": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.8266666666666667,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Tile Installation": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.6266666666666667,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Tile and Marble": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.8133333333333334,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Epoxy Floor Coating": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.49333333333333335,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Hardwood Floor Maintenance": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.68,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Resurfacing and Refinishing": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.6533333333333333,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Basement Remodeling": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.7466666666666667,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Basement Finishing": {
+      "total": 67,
+      "markets": 5,
+      "precision": 0.8507462686567164,
+      "phone_rate": 0.9850746268656716,
+      "per_market": 13.4
+    },
+    "Home Additions": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.8133333333333334,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Home Renovation": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.72,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Bathroom Design": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.7733333333333333,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Kitchen Design": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.6933333333333334,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Kitchen Cabinets": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.8133333333333334,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Cabinets": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.6933333333333334,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Countertops": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.7866666666666666,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Interior Contractors": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.29333333333333333,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Finish Carpentry": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.6666666666666666,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Bathroom Remodelers": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.8,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Remodeling": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.6,
+      "phone_rate": 0.9866666666666667,
+      "per_market": 15.0
+    },
+    "Home Improvement": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.5866666666666667,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "General Contractor": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.6933333333333334,
+      "phone_rate": 0.9866666666666667,
+      "per_market": 15.0
+    },
+    "Interior Remodeling": {
+      "total": 75,
+      "markets": 5,
+      "precision": 0.7066666666666667,
+      "phone_rate": 1.0,
+      "per_market": 15.0
+    },
+    "Whole House Remodeling": {
+      "total": 11,
+      "markets": 5,
+      "precision": 0.36363636363636365,
+      "phone_rate": 1.0,
+      "per_market": 2.2
+    }
+  }
+}

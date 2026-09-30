@@ -410,17 +410,67 @@ if os.environ.get("HOS_VERIFY_RUN") == "1":
 import os as _os
 
 if _os.environ.get("HOS_EXPANSION_RUN") == "1":
-    BBB_QUERIES = BBB_QUERIES + [
-        "Bathroom Remodel",
-        "Kitchen Remodel",
-        "Kitchen and Bath Remodeling",
-        "Bathroom Remodeling",
-        "Remodel Contractors",
-        "Tile Contractors",
-        "Ceramic Tile Contractors",
-        "Floor Installation",
-        "Hardwood Floor Contractors",
-        "Laminate Flooring",
+    # 48 candidates measured live against Atlanta, Dallas, Phoenix, Cleveland
+    # and Sacramento on 2026-09-30 (scripts/refine_queries.py). Ordered by
+    # in-niche results per page, so a run cut short still got the best terms.
+    #
+    # This REPLACES the flooring list rather than extending it. Nine of the old
+    # terms measured as restatements of a survivor and three fall below the
+    # precision floor; all twelve are already swept across the original 500
+    # cities, so retiring them costs nothing.
+    #
+    # Dropped as duplicates (page-1 overlap with the term that absorbed them):
+    #   floor hardwood 93% / flooring hardwood 90%  -> Hardwood Floor Contractors
+    #   Laminate Floors 99% / carpet flooring 88%   -> Laminate Flooring
+    #   Bathroom Remodel 97% / Bathroom Remodeling 92%
+    #     / Kitchen Remodel 85%                     -> Bathroom Remodelers
+    #   Kitchen Design 81%                          -> Bathroom Design
+    #   Floor Waxing 82%                            -> Floor Refinishing
+    #
+    # Dropped on precision (<45% in-niche), with what they actually drag in:
+    #   Interior Contractors 29%  - 33 painting, 9 roofing
+    #   Whole House Remodeling 36%
+    #   Tile Contractors 41%      - 31 roofing
+    #
+    # "Bathroom Remodelers" beating "Bathroom Remodel" looks like a typo and is
+    # not: 97% the same results at higher precision. Keep the plural.
+    BBB_QUERIES = [
+        "Hardwood Floor Contractors",      # 89.3% in-niche
+        "Kitchen and Bath Remodeling",     # 86.7%
+        "Vinyl Flooring",                  # 85.3%
+        "Basement Finishing",              # 85.1%
+        "Laminate Flooring",               # 84.0%
+        "Flooring Contractors",            # 82.7%
+        "custom flooring",                 # 82.7%
+        "Ceramic Tile Contractors",        # 82.7%
+        "New Carpets",                     # 82.7%
+        "Floor Coverings",                 # 81.3%
+        "Tile and Marble",                 # 81.3%
+        "Home Additions",                  # 81.3%
+        "Kitchen Cabinets",                # 81.3%
+        "Bathroom Remodelers",             # 80.0%
+        "Countertops",                     # 78.7%
+        "Bathroom Design",                 # 77.3%
+        "Floor Refinishing",               # 76.0%
+        "Floor Installation",              # 74.7%
+        "Basement Remodeling",             # 74.7%
+        "floor restoration",               # 72.0%
+        "Home Renovation",                 # 72.0%
+        "Rubber Flooring",                 # 70.7%  was 0-3% pre-allowlist
+        "Interior Remodeling",             # 70.7%
+        "Cabinets",                        # 69.3%
+        "General Contractor",              # 69.3%  see scoring/niche.py
+        "Hardwood Floor Maintenance",      # 68.0%
+        "carpet installation",             # 66.7%
+        "Finish Carpentry",                # 66.7%
+        "Floor Removal",                   # 65.3%
+        "Resurfacing and Refinishing",     # 65.3%
+        "Tile Installation",               # 62.7%
+        "Remodeling",                      # 60.0%
+        "Home Improvement",                # 58.7%
+        "Floor Resurfacing",               # 57.3%
+        "Epoxy Floor Coating",             # 49.3%
+        "Remodel Contractors",             # 46.7%
     ]
 
     _expanded_path = _os.path.join("data", "target_cities_expanded.txt")
