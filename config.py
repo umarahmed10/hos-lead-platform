@@ -485,12 +485,21 @@ if _os.environ.get("HOS_EXPANSION_RUN") == "1":
                 if len(_parts) >= 2:
                     _expanded.append((_parts[0], _parts[1].upper()))
 
-    # Original 500 first so any unfinished target is picked up, then the new
-    # markets in descending observed density. targets_done skips the 5,940
-    # already swept, so ordering costs nothing and the best markets land early
-    # -- which matters if the run is cut short by a block or a credit ceiling.
+    # NEW markets first, in descending observed density; the original 500 last.
+    #
+    # The reverse order was the obvious one and it was wrong. The old ledger
+    # (bbb_targets_done.txt) only covers the 12 retired flooring terms, so the
+    # original 500 cities do NOT get skipped -- they re-run under 36 new terms
+    # and return mostly businesses the corpus already holds. Measured: five
+    # already-swept Florida cities yielded 585 net-new each, against ~900 for
+    # never-searched markets. Same cost, two thirds the return, and they were
+    # sitting at the front of the queue.
+    #
+    # Density order within the new markets matters for the same reason: a run
+    # that stops early -- a block, a credit ceiling, a closed laptop -- should
+    # have spent its time on Phoenix and Omaha, not on the thin tail.
     _seen = set()
     TARGET_CITIES = [
-        _c for _c in (list(TARGET_CITIES) + _expanded)
+        _c for _c in (_expanded + list(TARGET_CITIES))
         if not (_c in _seen or _seen.add(_c))
     ]

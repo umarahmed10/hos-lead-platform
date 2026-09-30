@@ -66,6 +66,7 @@ COLUMNS = ["company_name", "phone_biz", "city", "state", "call_at_ist",
 
 _lock = threading.Lock()
 _stop = threading.Event()
+SEED_KEYS = set()   # corpus hashes, fixed at startup; see main()
 
 
 def load_seed():
@@ -174,7 +175,7 @@ def sweep_target(term, city, state, seen, writer, fh, ledger_fh, counts):
             k = phone_key(row["phone_biz"])
             with _lock:
                 if k in seen:
-                    counts["dupe"] += 1
+                    counts["dupe_corpus" if k in SEED_KEYS else "dupe_run"] += 1
                     continue
                 seen.add(k)
             fresh.append(row)
@@ -221,12 +222,29 @@ def load_cities(limit):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--cities", type=int, default=0)
-    ap.add_argument("--workers", type=int, default=config.WORKERS.get("bbb", 15))
+    ap.add_argument("--offset", type=int, default=0,
+                    help="skip the first N cities (for testing a slice)")
+    # config.WORKERS["bbb"] is 15 because the full agent hammers ~200 profile
+    # pages per target and Cloudflare objects. This script fetches 15 search
+    # pages per target and nothing else, which is a completely different
+    # request profile, so that ceiling does not transfer.
+    #
+    # Measured 2026-09-30, zero challenges at every step:
+    #     12 workers    9 targets/min
+    #     40          64
+    #     80         111
+    #    160         176
+    # Returns flatten after 80 (1.74x then 1.58x) as local bandwidth becomes
+    # the limit, so 80 is the default: most of the speed for half the footprint
+    # against someone else's servers. Raise it if the run has to fit a window.
+    ap.add_argument("--workers", type=int, default=80)
     args = ap.parse_args()
 
     os.makedirs(OUT_DIR, exist_ok=True)
     terms = load_terms()
-    cities = load_cities(args.cities)
+    cities = load_cities(0)[args.offset:]
+    if args.cities:
+        cities = cities[:args.cities]
 
     done = set()
     if os.path.exists(LEDGER):
@@ -237,6 +255,7 @@ def main():
                if "{}|{}|{}".format(c, s, t) not in done]
 
     seed = load_seed()
+    SEED_KEYS.update(seed)
     seen = set(seed)
     counts = collections.Counter()
 
@@ -269,10 +288,11 @@ def main():
                 if i % 25 == 0 or i == len(futures):
                     el = time.time() - started
                     rate = counts["new"] / (el / 3600) if el > 60 else 0
-                    print("{:>6}/{:<6} targets  new {:>7,}  dupe {:>7,}  "
-                          "{:>6,.0f} leads/hr".format(
-                              i, len(futures), counts["new"],
-                              counts["dupe"], rate))
+                    print("{:>6}/{:<6} targets  new {:>7,}  corpus-dupe {:>7,}  "
+                          "run-dupe {:>7,}  blocked {:>3}  {:>6,.0f} leads/hr"
+                          .format(i, len(futures), counts["new"],
+                                  counts["dupe_corpus"], counts["dupe_run"],
+                                  counts["blocked"], rate))
                 if _stop.is_set():
                     break
     except KeyboardInterrupt:
@@ -281,10 +301,18 @@ def main():
         fh.close()
         ledger_fh.close()
 
-    print("\nnet-new leads   {:,}".format(counts["new"]))
-    print("skipped as dupe {:,}".format(counts["dupe"]))
-    print("targets done    {:,}".format(counts["targets"]))
-    print("output          {}".format(CSV_PATH))
+    el = time.time() - started
+    print("\nnet-new leads       {:,}".format(counts["new"]))
+    print("already in corpus   {:,}".format(counts["dupe_corpus"]))
+    print("repeat across terms {:,}".format(counts["dupe_run"]))
+    print("challenged          {:,}".format(counts["blocked"]))
+    print("targets done        {:,}".format(counts["targets"]))
+    print("elapsed             {:.1f} min  ({:.1f} targets/min, "
+          "{:,.0f} leads/hr)".format(
+              el / 60,
+              counts["targets"] / (el / 60) if el else 0,
+              counts["new"] / (el / 3600) if el else 0))
+    print("output              {}".format(CSV_PATH))
 
 
 if __name__ == "__main__":

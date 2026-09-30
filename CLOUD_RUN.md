@@ -60,16 +60,30 @@ about datacentre IP reputation, which is the one assumption this rests on.
 
 **2. Sweep.**
 
-    python -m scripts.fast_sweep --workers 15
+    python -m scripts.fast_sweep --workers 80
 
 Search pages only. Resumable -- `data/fast_sweep_done.txt` is the ledger and
 completed targets are skipped on restart. It writes leads to
 `data/out/fast_sweep_leads.csv` as it goes and flushes after every page, so a
 kill loses nothing. It stops itself after 10 Cloudflare challenges.
 
-Use `--cities N` to work the list in chunks. The full 63,792 targets is a
-multi-day run; the city list is density-ordered, so the early chunks are worth
-disproportionately more than the late ones.
+Use `--cities N` / `--offset N` to work the list in chunks. The city list puts
+never-searched, high-density markets first, so early chunks are worth
+disproportionately more than late ones.
+
+Throughput measured 2026-09-30 from this machine, zero Cloudflare challenges
+at every level:
+
+| workers | targets/min | ETA for 63,792 |
+|---:|---:|---:|
+| 12 | 9 | 5 days |
+| 40 | 64 | 17 hours |
+| 80 | 111 | **9.6 hours** |
+| 160 | 176 | **6 hours** |
+
+Gains flatten past 80 (1.74x then 1.58x) as local bandwidth binds. At these
+speeds the whole sweep fits in one overnight run on a home connection, which
+is worth weighing against a cloud IP that may not be served at all.
 
 **3. Commit every ~30 minutes.**
 
