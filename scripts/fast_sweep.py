@@ -257,12 +257,32 @@ def main():
     seed = load_seed()
     SEED_KEYS.update(seed)
     seen = set(seed)
+
+    # Re-seed from what previous runs already wrote. The ledger stops a target
+    # being re-swept, but BBB returns the same business across many different
+    # (city, term) targets, so a resumed run would otherwise re-append leads it
+    # had already banked. Twenty test cities produced 17,255 rows for 13,644
+    # distinct phones before this existed.
+    prior = 0
+    if os.path.exists(CSV_PATH):
+        with open(CSV_PATH, newline="", encoding="utf-8") as f:
+            for row in csv.DictReader(f):
+                digits = re.sub(r"\D", "", row.get("phone_biz") or "")[-10:]
+                if len(digits) != 10:
+                    continue
+                k = phone_key(digits)
+                if k not in seen:
+                    seen.add(k)
+                    prior += 1
+
     counts = collections.Counter()
 
     print("terms   {}".format(len(terms)))
     print("cities  {}".format(len(cities)))
     print("targets {:,} ({:,} already done)".format(len(targets), len(done)))
     print("corpus  {:,} phones seeded for dedupe".format(len(seed)))
+    if prior:
+        print("banked  {:,} leads already collected by earlier runs".format(prior))
     print("workers {}\n".format(args.workers))
 
     new_file = not os.path.exists(CSV_PATH)
