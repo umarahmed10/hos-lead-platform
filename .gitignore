@@ -1,0 +1,14 @@
+data/sheets_service_account.json
+data/leads.db
+data/leads.db-shm
+data/leads.db-wal
+data/leads_backup_*.db
+data/pipeline_state.json
+data/state_cache/
+data/gmaps_quota.json
+data/exports/
+data/phone_verify_runs/
+.env
+logs/
+__pycache__/
+*.pyc

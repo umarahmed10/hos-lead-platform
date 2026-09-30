@@ -1,0 +1,1274 @@
+# city|state|leads_already_seen_from_spillover
+# generated from 7718 observed markets; threshold >= 5
+Omaha|NE|338
+Wichita|KS|254
+Saint Louis|MO|191
+Oklahoma City|OK|184
+Phoenix|AZ|177
+Portland|OR|177
+Memphis|TN|170
+Denver|CO|153
+Jacksonville|FL|149
+Miami|FL|148
+Tulsa|OK|139
+Sioux Falls|SD|138
+El Paso|TX|129
+Houston|TX|129
+Charlotte|NC|128
+Orlando|FL|124
+Chicago|IL|123
+Columbus|OH|118
+Rochester|NY|118
+Birmingham|AL|111
+Honolulu|HI|95
+Cincinnati|OH|92
+Kansas City|MO|90
+San Diego|CA|87
+Austin|TX|82
+Colorado Springs|CO|82
+Seattle|WA|82
+Dayton|OH|77
+Billings|MT|73
+Lubbock|TX|73
+Fort Worth|TX|71
+Little Rock|AR|70
+Sacramento|CA|70
+Milwaukee|WI|69
+Tampa|FL|69
+Tyler|TX|66
+Vancouver|WA|63
+New Orleans|LA|62
+Salem|OR|60
+Meridian|ID|59
+Mobile|AL|59
+Saint Paul|MN|59
+San Antonio|TX|59
+Aurora|CO|57
+Baton Rouge|LA|57
+Dallas|TX|55
+Fort Collins|CO|55
+Kent|WA|55
+Pensacola|FL|55
+Rapid City|SD|52
+Virginia Beach|VA|52
+Salt Lake City|UT|51
+Bend|OR|49
+Des Moines|IA|49
+Everett|WA|48
+Nashville|TN|48
+Panama City|FL|48
+Corpus Christi|TX|47
+Kennewick|WA|47
+Savannah|GA|47
+Florissant|MO|46
+Nampa|ID|46
+Marietta|GA|44
+Edmond|OK|43
+Fort Wayne|IN|43
+Jackson|MS|43
+Topeka|KS|43
+Cedar Rapids|IA|41
+Raleigh|NC|41
+Knoxville|TN|40
+Renton|WA|40
+Abilene|TX|39
+Kenner|LA|39
+Overland Park|KS|38
+Saint Charles|MO|38
+Bellevue|NE|37
+Longview|TX|37
+Redding|CA|37
+San Jose|CA|37
+Auburn|WA|36
+Caldwell|ID|36
+Grants Pass|OR|36
+Lawrenceville|GA|36
+Medford|OR|35
+Rockford|IL|35
+Gilbert|AZ|34
+Madison|WI|34
+Arvada|CO|33
+Grand Island|NE|33
+Lexington|KY|33
+Lynnwood|WA|33
+Olathe|KS|33
+Rocklin|CA|33
+San Francisco|CA|33
+Coeur D Alene|ID|32
+Dothan|AL|32
+Fort Myers|FL|32
+Cape Coral|FL|31
+Greeley|CO|31
+Huntsville|AL|31
+Shreveport|LA|31
+Albany|NY|30
+Gresham|OR|30
+Lawrence|KS|30
+Los Angeles|CA|30
+Missoula|MT|30
+Spokane Valley|WA|30
+Broken Arrow|OK|29
+Conway|AR|29
+North Little Rock|AR|29
+Roanoke|VA|29
+Albany|OR|28
+Fargo|ND|28
+Kansas City|KS|28
+Lake Charles|LA|28
+Loveland|CO|28
+Ocala|FL|28
+San Angelo|TX|28
+Thornton|CO|28
+Baltimore|MD|27
+Boca Raton|FL|27
+Centennial|CO|27
+Great Falls|MT|27
+Green Bay|WI|27
+Hot Springs|AR|27
+Lafayette|LA|27
+Lakewood|CO|27
+O Fallon|MO|27
+Peoria|IL|27
+Schenectady|NY|27
+Wichita Falls|TX|27
+Bellevue|WA|26
+Chandler|AZ|26
+Charleston|SC|26
+Fort Lauderdale|FL|26
+Grand Rapids|MI|26
+Lees Summit|MO|26
+Midland|TX|26
+Spokane Vly|WA|26
+Stockton|CA|26
+Waterbury|CT|26
+Yakima|WA|26
+Bozeman|MT|25
+Concord|CA|25
+Fayetteville|AR|25
+Folsom|CA|25
+Kissimmee|FL|25
+Norfolk|NE|25
+Parker|CO|25
+Saint Peters|MO|25
+Arlington|TX|24
+Fenton|MO|24
+Fort Walton Beach|FL|24
+Grass Valley|CA|24
+Idaho Falls|ID|24
+Kearney|NE|24
+Murfreesboro|TN|24
+Oakland|CA|24
+Pelham|AL|24
+Rogers|AR|24
+Springdale|AR|24
+Springfield|OR|24
+Tuscaloosa|AL|24
+Amarillo|TX|23
+Chesapeake|VA|23
+Council Bluffs|IA|23
+Fort Smith|AR|23
+Greensboro|NC|23
+Pompano Beach|FL|23
+Roseville|CA|23
+Columbia|MO|22
+Federal Way|WA|22
+Matthews|NC|22
+North Charleston|SC|22
+Plano|TX|22
+San Marcos|CA|22
+Snohomish|WA|22
+Surprise|AZ|22
+Lewisville|TX|21
+Longwood|FL|21
+Manchester|NH|21
+Modesto|CA|21
+Olive Branch|MS|21
+Twin Falls|ID|21
+Vacaville|CA|21
+Arnold|MO|20
+Commerce City|CO|20
+Crestview|FL|20
+Durham|NC|20
+Evansville|IN|20
+Longmont|CO|20
+Montgomery|AL|20
+Palm Bay|FL|20
+Youngstown|OH|20
+Bloomington|MN|19
+Brandon|MS|19
+Clarksville|TN|19
+Clearwater|FL|19
+Hattiesburg|MS|19
+Mckinney|TX|19
+Post Falls|ID|19
+Round Rock|TX|19
+Spring|TX|19
+Vista|CA|19
+Augusta|GA|18
+Benton|AR|18
+Broomfield|CO|18
+Burnsville|MN|18
+Kailua Kona|HI|18
+Lincoln|CA|18
+Newark|DE|18
+Salina|KS|18
+Wentzville|MO|18
+Ballwin|MO|17
+Canton|OH|17
+Central Point|OR|17
+Cheyenne|WY|17
+Florence|MS|17
+Foley|AL|17
+Hot Springs National Park|AR|17
+Kalispell|MT|17
+Newnan|GA|17
+Oxnard|CA|17
+Panama City Beach|FL|17
+Papillion|NE|17
+Rock Hill|SC|17
+Watertown|SD|17
+Waukesha|WI|17
+Winter Garden|FL|17
+Winter Park|FL|17
+Bentonville|AR|16
+Chattanooga|TN|16
+Fresno|CA|16
+Gastonia|NC|16
+Grandview|MO|16
+Holland|OH|16
+Maumee|OH|16
+Philadelphia|PA|16
+Placerville|CA|16
+Portland|ME|16
+Richland|WA|16
+San Rafael|CA|16
+Schaumburg|IL|16
+West Fargo|ND|16
+Anniston|AL|15
+Avondale|AZ|15
+Belgrade|MT|15
+Bessemer|AL|15
+Castle Rock|CO|15
+Clackamas|OR|15
+Concord|NC|15
+Dickinson|ND|15
+Franklin|TN|15
+Frisco|TX|15
+Goodyear|AZ|15
+Grand Prairie|TX|15
+Highlands Ranch|CO|15
+Hutchinson|KS|15
+Lakeville|MN|15
+Lockport|NY|15
+Milton|FL|15
+Monroe|LA|15
+Moses Lake|WA|15
+North Platte|NE|15
+North Tonawanda|NY|15
+Oregon City|OR|15
+Pocatello|ID|15
+Prescott|AZ|15
+Racine|WI|15
+Redmond|WA|15
+Rochester|MN|15
+Santa Rosa|CA|15
+Shawnee|KS|15
+Snellville|GA|15
+Springfield|OH|15
+Wallingford|CT|15
+Warren|OH|15
+West Jordan|UT|15
+Anaheim|CA|14
+Burleson|TX|14
+Coos Bay|OR|14
+Dalton|GA|14
+Destin|FL|14
+Elk Grove|CA|14
+Hastings|NE|14
+Hoover|AL|14
+Indian Trail|NC|14
+Kennesaw|GA|14
+Lexington|SC|14
+Macon|GA|14
+Manchester|CT|14
+Newport News|VA|14
+Niagara Falls|NY|14
+Plainfield|IL|14
+Poway|CA|14
+Saint Augustine|FL|14
+Simi Valley|CA|14
+Stamford|CT|14
+Sylvania|OH|14
+Vidor|TX|14
+Waipahu|HI|14
+Westerville|OH|14
+Wheat Ridge|CO|14
+Woodinville|WA|14
+Altamonte Springs|FL|13
+Brooklyn Park|MN|13
+Buford|GA|13
+Conyers|GA|13
+Delray Beach|FL|13
+Eau Claire|WI|13
+Findlay|OH|13
+Flower Mound|TX|13
+Fort Mill|SC|13
+Freeport|FL|13
+Fremont|NE|13
+Jacksonville|AR|13
+Jefferson City|MO|13
+Kuna|ID|13
+Mooresville|NC|13
+New Castle|DE|13
+Nixa|MO|13
+Olympia|WA|13
+Pearl|MS|13
+Perrysburg|OH|13
+Pflugerville|TX|13
+Port Arthur|TX|13
+Reynoldsburg|OH|13
+Richardson|TX|13
+Sandusky|OH|13
+Santa Fe|NM|13
+Skokie|IL|13
+Spring Hill|FL|13
+Tiffin|OH|13
+Tracy|CA|13
+Troy|MO|13
+Tualatin|OR|13
+West Palm Beach|FL|13
+Acworth|GA|12
+Allen|TX|12
+Beavercreek|OH|12
+Bloomington|IL|12
+Boulder|CO|12
+Casper|WY|12
+Chula Vista|CA|12
+Coral Springs|FL|12
+Corvallis|OR|12
+Draper|UT|12
+Elk River|MN|12
+Fairhope|AL|12
+Garland|TX|12
+Harrisburg|SD|12
+Janesville|WI|12
+Jonesboro|AR|12
+La Crosse|WI|12
+Largo|FL|12
+Mandeville|LA|12
+Marshall|TX|12
+Prior Lake|MN|12
+Rockville|MD|12
+Roswell|GA|12
+Saint Cloud|FL|12
+Santa Rosa Beach|FL|12
+Sierra Vista|AZ|12
+Truckee|CA|12
+Ventura|CA|12
+Walnut Creek|CA|12
+Webster|NY|12
+West Linn|OR|12
+Worcester|MA|12
+Aberdeen|SD|11
+Anderson|IN|11
+Annapolis|MD|11
+Apple Valley|MN|11
+Arlington|TN|11
+Auburn|CA|11
+Belton|MO|11
+Bennington|NE|11
+Bixby|OK|11
+Bonita Springs|FL|11
+Bonney Lake|WA|11
+Bowling Green|OH|11
+Bremerton|WA|11
+Cabot|AR|11
+Carmel|IN|11
+Christiansburg|VA|11
+Columbus|NE|11
+Deer Park|WA|11
+Deerfield Beach|FL|11
+Defuniak Springs|FL|11
+Denham Springs|LA|11
+Depew|NY|11
+Des Plaines|IL|11
+Georgetown|TX|11
+Gering|NE|11
+Gillette|WY|11
+Greenville|SC|11
+Gretna|LA|11
+Harvey|LA|11
+Haysville|KS|11
+Irving|TX|11
+Jackson|MO|11
+Laurel|MD|11
+Lebanon|OR|11
+Long Beach|MS|11
+Madison|MS|11
+Manhattan|KS|11
+Meriden|CT|11
+Middletown|DE|11
+Mission Viejo|CA|11
+Mount Pleasant|SC|11
+Myrtle Beach|SC|11
+Napa|CA|11
+Norcross|GA|11
+Norwalk|OH|11
+Palestine|TX|11
+Queen Creek|AZ|11
+Rockwall|TX|11
+San Mateo|CA|11
+Sandy|UT|11
+Tea|SD|11
+Tonawanda|NY|11
+West Monroe|LA|11
+West Seneca|NY|11
+Winston Salem|NC|11
+Woodstock|GA|11
+Asheville|NC|10
+Auburndale|FL|10
+Blaine|MN|10
+Blue Springs|MO|10
+Bossier City|LA|10
+Branson|MO|10
+Carlsbad|CA|10
+Centerville|OH|10
+Chico|CA|10
+Columbus|MS|10
+Covington|GA|10
+Davie|FL|10
+Deltona|FL|10
+East Hartford|CT|10
+Elk Grove Village|IL|10
+Ellensburg|WA|10
+Emmett|ID|10
+Fairfield|OH|10
+Farmington|MN|10
+Florence|KY|10
+Germantown|TN|10
+Grabill|IN|10
+Grand Forks|ND|10
+Granite City|IL|10
+Happy Valley|OR|10
+Hartford|CT|10
+Hernando|MS|10
+Jackson|TN|10
+Jasper|AL|10
+Keizer|OR|10
+Lake Stevens|WA|10
+Lake Worth|FL|10
+Leander|TX|10
+Lima|OH|10
+Maple Grove|MN|10
+Medina|OH|10
+Monroe|MI|10
+Mountain Home|AR|10
+Nederland|TX|10
+New Haven|CT|10
+North Richland Hills|TX|10
+Ocean Springs|MS|10
+Orange Park|FL|10
+Owasso|OK|10
+Pekin|IL|10
+Port Charlotte|FL|10
+Rancho Cordova|CA|10
+Redwood City|CA|10
+Rexburg|ID|10
+Riverton|UT|10
+Saint Petersburg|FL|10
+Salt Lake Cty|UT|10
+San Leandro|CA|10
+Silver Spring|MD|10
+Sioux City|IA|10
+South Jordan|UT|10
+Springfield|IL|10
+Stratford|CT|10
+Sun Prairie|WI|10
+Tigard|OR|10
+Tupelo|MS|10
+Wailuku|HI|10
+West Bend|WI|10
+West Hartford|CT|10
+Westminster|CO|10
+Wilmington|NC|10
+Windsor|CO|10
+Windsor|CT|10
+Yankton|SD|10
+Alabaster|AL|9
+Alexander|AR|9
+Apopka|FL|9
+Arlington Heights|IL|9
+Athens|GA|9
+Beaufort|SC|9
+Belton|TX|9
+Brandon|SD|9
+Brentwood|CA|9
+Brookings|SD|9
+Brunswick|GA|9
+Butte|MT|9
+Carrollton|TX|9
+Castro Valley|CA|9
+Cheney|WA|9
+Citrus Heights|CA|9
+Cleveland|TN|9
+Cocoa|FL|9
+Columbus|IN|9
+Cookeville|TN|9
+Cottage Grove|OR|9
+Dallas|GA|9
+East Syracuse|NY|9
+Elmira|NY|9
+Fairport|NY|9
+Freeport|IL|9
+Gainesville|FL|9
+Goddard|KS|9
+Grand Junction|CO|9
+Hays|KS|9
+Hilliard|OH|9
+Huntersville|NC|9
+Hutto|TX|9
+Imperial|MO|9
+Kannapolis|NC|9
+Kapolei|HI|9
+Katy|TX|9
+Lafayette|CO|9
+Lake City|FL|9
+Lebanon|OH|9
+Lehi|UT|9
+Liberty Lake|WA|9
+Livermore|CA|9
+Loganville|GA|9
+Massillon|OH|9
+Middleburg|FL|9
+Milford|OH|9
+Miramar|FL|9
+Moscow|ID|9
+Naugatuck|CT|9
+New York|NY|9
+North Port|FL|9
+Palatine|IL|9
+Pearland|TX|9
+Picayune|MS|9
+Pleasanton|CA|9
+Poplar Bluff|MO|9
+Quincy|IL|9
+Ridgeland|MS|9
+Santa Maria|CA|9
+Sherwood|AR|9
+Sun City|AZ|9
+Sunrise|FL|9
+Traverse City|MI|9
+Waco|TX|9
+Walla Walla|WA|9
+Warner Robins|GA|9
+Washington|MO|9
+Watertown|NY|9
+West Park|FL|9
+West Richland|WA|9
+Whitehouse|TX|9
+Ada|OK|8
+Alexandria|LA|8
+Amherst|NY|8
+Amsterdam|NY|8
+Andover|MN|8
+Auburn|MA|8
+Bel Air|MD|8
+Beloit|WI|8
+Biloxi|MS|8
+Binghamton|NY|8
+Bloomington|IN|8
+Boynton Beach|FL|8
+Bristol|CT|8
+Calera|AL|8
+Cedar Park|TX|8
+Chillicothe|OH|8
+Chino Valley|AZ|8
+Choctaw|OK|8
+Clermont|FL|8
+Clifton Park|NY|8
+Danville|CA|8
+Danville|VA|8
+De Pere|WI|8
+Des Moines|WA|8
+Eagle Point|OR|8
+East Peoria|IL|8
+Edmonds|WA|8
+Englewood|OH|8
+Evergreen|CO|8
+Fayetteville|NC|8
+Fond Du Lac|WI|8
+Gaithersburg|MD|8
+Galion|OH|8
+Goose Creek|SC|8
+Grand Island|NY|8
+Grove City|OH|8
+Hamburg|NY|8
+Hamilton|OH|8
+Hermiston|OR|8
+Hialeah|FL|8
+Houma|LA|8
+Inver Grove Heights|MN|8
+Irondale|AL|8
+Irvine|CA|8
+Klamath Falls|OR|8
+La Pine|OR|8
+Lafayette|IN|8
+Lancaster|NY|8
+Leesburg|FL|8
+Liverpool|NY|8
+Livonia|MI|8
+Loomis|CA|8
+Middletown|CT|8
+Midvale|UT|8
+Milford|MA|8
+Mill Creek|WA|8
+Milwaukie|OR|8
+Mitchell|SD|8
+Moorhead|MN|8
+Mount Juliet|TN|8
+Murrieta|CA|8
+Muskego|WI|8
+Muskegon|MI|8
+Napoleon|OH|8
+Nashua|NH|8
+New Albany|OH|8
+Niceville|FL|8
+North Bend|OR|8
+North Liberty|IA|8
+Northglenn|CO|8
+O Fallon|IL|8
+Oakley|CA|8
+Oregon|OH|8
+Osage Beach|MO|8
+Oswego|NY|8
+Ozark|MO|8
+Paradise|CA|8
+Pine Bluff|AR|8
+Plainfield|IN|8
+Port Saint Lucie|FL|8
+Portsmouth|VA|8
+Redmond|OR|8
+Rensselaer|NY|8
+Rio Linda|CA|8
+Riverside|CA|8
+Rolla|MO|8
+Sand Springs|OK|8
+South Bend|IN|8
+Staten Island|NY|8
+The Dalles|OR|8
+Tipp City|OH|8
+Trussville|AL|8
+Valley Center|KS|8
+Washington|DC|8
+West Columbia|SC|8
+West Springfield|MA|8
+West Valley City|UT|8
+Winter Haven|FL|8
+Winter Springs|FL|8
+Alexandria|VA|7
+Anoka|MN|7
+Apache Jct|AZ|7
+Augusta|KS|7
+Baldwinsville|NY|7
+Batavia|NY|7
+Batavia|OH|7
+Beatrice|NE|7
+Bedford|VA|7
+Bethel Park|PA|7
+Beverly|MA|7
+Black Hawk|SD|7
+Bountiful|UT|7
+Bradenton|FL|7
+Bridgeton|MO|7
+Brockport|NY|7
+Brookfield|CT|7
+Bryan|OH|7
+Bryan|TX|7
+Cameron Park|CA|7
+Canandaigua|NY|7
+Cantonment|FL|7
+Carmichael|CA|7
+Carson City|NV|7
+Cartersville|GA|7
+Cave Creek|AZ|7
+Chantilly|VA|7
+Chehalis|WA|7
+Chillicothe|IL|7
+College Station|TX|7
+Colville|WA|7
+Coon Rapids|MN|7
+Coralville|IA|7
+Cottonwood|AZ|7
+Creswell|OR|7
+Decatur|GA|7
+Derby|KS|7
+Downers Grove|IL|7
+East Aurora|NY|7
+El Cajon|CA|7
+El Dorado Hills|CA|7
+Ellicott City|MD|7
+Enfield|CT|7
+Fairborn|OH|7
+Fallbrook|CA|7
+Farmington|MO|7
+Festus|MO|7
+Flint|TX|7
+Forest Lake|MN|7
+Fostoria|OH|7
+Fredericksburg|VA|7
+Fremont|OH|7
+Galloway|OH|7
+Gardendale|AL|7
+Gig Harbor|WA|7
+Gonzales|LA|7
+Goodlettsville|TN|7
+Gretna|NE|7
+Groveport|OH|7
+Gulf Breeze|FL|7
+Halethorpe|MD|7
+Hartland|WI|7
+Hayden|ID|7
+Hendersonville|TN|7
+Hillsboro|MO|7
+Hilton|NY|7
+Homewood|AL|7
+Jonesboro|GA|7
+Joplin|MO|7
+Kailua|HI|7
+Kyle|TX|7
+Lake Elsinore|CA|7
+Lake Forest|CA|7
+Lake Oswego|OR|7
+Lake Zurich|IL|7
+Lancaster|OH|7
+Laredo|TX|7
+Las Cruces|NM|7
+Layton|UT|7
+Lehigh Acres|FL|7
+Lindale|TX|7
+Lombard|IL|7
+Los Lunas|NM|7
+Loveland|OH|7
+Mabelvale|AR|7
+Manassas|VA|7
+Marlborough|MA|7
+Marrero|LA|7
+Marysville|WA|7
+Maryville|TN|7
+Medley|FL|7
+Mentor|OH|7
+Meridian|MS|7
+Mililani|HI|7
+Millersville|MD|7
+Monroe|WA|7
+Murrells Inlet|SC|7
+New Braunfels|TX|7
+New Carlisle|OH|7
+New London|WI|7
+Newington|CT|7
+Newton|KS|7
+Noblesville|IN|7
+North Canton|OH|7
+North Chesterfield|VA|7
+North Hollywood|CA|7
+Northfield|MN|7
+Norton|OH|7
+Norwalk|CT|7
+Novato|CA|7
+Ogallala|NE|7
+Pasadena|MD|7
+Pembroke Pines|FL|7
+Petaluma|CA|7
+Piedmont|OK|7
+Pittsford|NY|7
+Prairieville|LA|7
+Prescott Valley|AZ|7
+Provo|UT|7
+Punta Gorda|FL|7
+Republic|MO|7
+Rio Rancho|NM|7
+Riverview|FL|7
+Rockton|IL|7
+San Pablo|CA|7
+San Ramon|CA|7
+San Tan Valley|AZ|7
+San Tan Vly|AZ|7
+Sandpoint|ID|7
+Santa Clara|CA|7
+Sappington|MO|7
+Saratoga Springs|NY|7
+Selah|WA|7
+Smyrna|TN|7
+Sonora|CA|7
+South Lake Tahoe|CA|7
+Southlake|TX|7
+Springboro|OH|7
+Springfield|VA|7
+St Augustine|FL|7
+Sterling|VA|7
+Stillwater|MN|7
+Sturgis|SD|7
+Susanville|CA|7
+Suwanee|GA|7
+Swanton|OH|7
+Tecumseh|MI|7
+Temecula|CA|7
+Texarkana|TX|7
+Troutdale|OR|7
+Troy|OH|7
+Utica|NY|7
+Valdosta|GA|7
+Veneta|OR|7
+Vermilion|OH|7
+Vero Beach|FL|7
+Vestavia|AL|7
+Victoria|TX|7
+Westfield|MA|7
+Xenia|OH|7
+Yuma|AZ|7
+Addison|IL|6
+Aiken|SC|6
+Alachua|FL|6
+Albany|GA|6
+Andover|KS|6
+Antioch|CA|6
+Arkadelphia|AR|6
+Arlington|WA|6
+Athens|AL|6
+Azle|TX|6
+Ballston Spa|NY|6
+Bella Vista|AR|6
+Belmont|CA|6
+Berkeley|CA|6
+Berlin|MD|6
+Bishop|CA|6
+Bronx|NY|6
+Brookings|OR|6
+Bullard|TX|6
+Burlingame|CA|6
+Camarillo|CA|6
+Cambridge|MN|6
+Canton|GA|6
+Casselberry|FL|6
+Chadron|NE|6
+Chapel Hill|NC|6
+Chelan|WA|6
+Claremore|OK|6
+Clayton|NC|6
+Cleveland|TX|6
+College Place|WA|6
+Colleyville|TX|6
+Collinsville|OK|6
+Conroe|TX|6
+Cornelius|NC|6
+Cortland|NY|6
+Costa Mesa|CA|6
+Cottage Grove|MN|6
+Cottleville|MO|6
+Council Blfs|IA|6
+Cranston|RI|6
+Crofton|MD|6
+Crystal Springs|MS|6
+Dacula|GA|6
+Dawsonville|GA|6
+De Soto|MO|6
+Delaware|OH|6
+Derry|NH|6
+Dodge City|KS|6
+Eagle|ID|6
+Eagle River|AK|6
+El Dorado Hls|CA|6
+El Sobrante|CA|6
+Endwell|NY|6
+Englewood|FL|6
+Euless|TX|6
+Ewa Beach|HI|6
+Fair Oaks|CA|6
+Flowood|MS|6
+Forney|TX|6
+Franklin|WI|6
+Gansevoort|NY|6
+Garden City|ID|6
+Garner|NC|6
+Glen Burnie|MD|6
+Glenview|IL|6
+Granite Bay|CA|6
+Grapevine|TX|6
+Greenfield|WI|6
+Greensburg|PA|6
+Gurnee|IL|6
+Harrisburg|PA|6
+Haverhill|MA|6
+Hendersonville|NC|6
+Hilton Head Island|SC|6
+Hinesville|GA|6
+Hudson|FL|6
+Huntington Beach|CA|6
+Huron|SD|6
+Ithaca|NY|6
+Jamestown|NY|6
+Jefferson|OR|6
+Jeffersonville|IN|6
+Kalamazoo|MI|6
+La Vergne|TN|6
+Laguna Hills|CA|6
+Laramie|WY|6
+League City|TX|6
+Lewes|DE|6
+Liberty|MO|6
+Litchfield Park|AZ|6
+Long Beach|CA|6
+Lumberton|TX|6
+Lutz|FL|6
+Lynn Haven|FL|6
+Manteca|CA|6
+Maple Valley|WA|6
+Maryland Heights|MO|6
+Massena|NY|6
+Maumelle|AR|6
+Mcfarland|WI|6
+Mchenry|IL|6
+Mcminnville|OR|6
+Medical Lake|WA|6
+Melissa|TX|6
+Miamisburg|OH|6
+Millersburg|OH|6
+Millington|TN|6
+Milton Freewater|OR|6
+Mint Hill|NC|6
+Moncks Corner|SC|6
+Monroe|GA|6
+Moreno Valley|CA|6
+Morganton|NC|6
+Morton|IL|6
+Mount Holly|NC|6
+Mountlake Terrace|WA|6
+Mukilteo|WA|6
+Mustang|OK|6
+Neenah|WI|6
+New Berlin|WI|6
+New Port Richey|FL|6
+North Haven|CT|6
+Northwood|OH|6
+Norwich|CT|6
+Nottingham|MD|6
+Oak Creek|WI|6
+Oak Lawn|IL|6
+Ogdensburg|NY|6
+Oklahoma|OK|6
+Orchard Park|NY|6
+Oroville|CA|6
+Oxford|MS|6
+Parma|OH|6
+Peachtree City|GA|6
+Pearl City|HI|6
+Pendleton|OR|6
+Penfield|NY|6
+Plain City|OH|6
+Pleasant Hill|CA|6
+Ponca City|OK|6
+Port Orchard|WA|6
+Port Richey|FL|6
+Priest River|ID|6
+Queensbury|NY|6
+Rathdrum|ID|6
+Rochester|NH|6
+Rowlett|TX|6
+Royse City|TX|6
+Saint Charles|IL|6
+Saint Cloud|MN|6
+Salem|VA|6
+San Carlos|CA|6
+Santa Ana|CA|6
+Scappoose|OR|6
+Searcy|AR|6
+Seaside|OR|6
+Semmes|AL|6
+Shady Cove|OR|6
+Shakopee|MN|6
+Smyrna|GA|6
+South Portland|ME|6
+Spanaway|WA|6
+Spearfish|SD|6
+St Petersburg|FL|6
+Stafford|TX|6
+Stockbridge|GA|6
+Stone Mountain|GA|6
+Strongsville|OH|6
+Terrell|TX|6
+Thomasville|NC|6
+Tillamook|OR|6
+Torrington|CT|6
+Wake Forest|NC|6
+Waldorf|MD|6
+Walker|LA|6
+Warr Acres|OK|6
+Watertown|WI|6
+Waukee|IA|6
+Weatherford|TX|6
+Weldon Spring|MO|6
+West Chicago|IL|6
+Wethersfield|CT|6
+Wexford|PA|6
+White Bear Lake|MN|6
+White Hall|AR|6
+Wildwood|FL|6
+Williston|ND|6
+Willoughby|OH|6
+Woodbridge|VA|6
+Woodbury|MN|6
+Yelm|WA|6
+Agawam|MA|5
+Algonquin|IL|5
+Altoona|IA|5
+Anthem|AZ|5
+Antioch|IL|5
+Ardmore|OK|5
+Ashland|OR|5
+Athens|TX|5
+Auburn|NY|5
+Austin|AR|5
+Barnhart|MO|5
+Batesville|AR|5
+Battle Ground|WA|5
+Bauxite|AR|5
+Baytown|TX|5
+Bear|DE|5
+Bel Aire|KS|5
+Belle Chasse|LA|5
+Belle Fourche|SD|5
+Benicia|CA|5
+Berthoud|CO|5
+Blacksburg|VA|5
+Bloomingdale|IL|5
+Bluffdale|UT|5
+Bolingbrook|IL|5
+Bowling Green|KY|5
+Buffalo|MN|5
+Burlington|MA|5
+Burlington|VT|5
+Callaway|FL|5
+Camdenton|MO|5
+Cedar Creek|TX|5
+Cedar Hill|MO|5
+Centerton|AR|5
+Chanhassen|MN|5
+Chaska|MN|5
+Cheney|KS|5
+Cherokee Village|AR|5
+Clanton|AL|5
+Clinton|MS|5
+Coconut Creek|FL|5
+Covington|KY|5
+Cpe Girardeau|MO|5
+Crete|NE|5
+Crown Point|IN|5
+Crystal Lake|IL|5
+Dahlonega|GA|5
+Daytona Beach|FL|5
+Decatur|IL|5
+Deerfield|IL|5
+Defiance|OH|5
+Dexter|MO|5
+Duluth|MN|5
+El Dorado|AR|5
+Elberta|AL|5
+Elgin|TX|5
+Elyria|OH|5
+Enterprise|AL|5
+Erie|CO|5
+Fairfield|CA|5
+Farmington|AR|5
+Florence|AL|5
+Forest Hill|MD|5
+Fountain Valley|CA|5
+Fridley|MN|5
+Fulton|NY|5
+Galesburg|IL|5
+Georgetown|DE|5
+Germantown|WI|5
+Gibsonia|PA|5
+Glastonbury|CT|5
+Glenville|NY|5
+Glenwood|IA|5
+Gloucester|MA|5
+Goshen|OH|5
+Gouverneur|NY|5
+Granbury|TX|5
+Great Bend|KS|5
+Greenbrier|AR|5
+Greendale|WI|5
+Greenville|TX|5
+Hardeeville|SC|5
+Harlan|IA|5
+Haslet|TX|5
+Hazel Green|AL|5
+Helena|AL|5
+Hickman|NE|5
+High Ridge|MO|5
+Hoffman Estates|IL|5
+Homestead|FL|5
+Hooksett|NH|5
+Horn Lake|MS|5
+Hurst|TX|5
+Indianola|IA|5
+Jacksonville Beach|FL|5
+Jenks|OK|5
+Johns Creek|GA|5
+Junction City|OR|5
+Kenmore|NY|5
+Kenmore|WA|5
+Kent|OH|5
+Kingston|WA|5
+La Mesa|CA|5
+Lacey|WA|5
+Ladson|SC|5
+Lagrange|GA|5
+Lakewood Ranch|FL|5
+Lambertville|MI|5
+Laurel|MS|5
+Laurel|MT|5
+Lewis Center|OH|5
+Liberty|TX|5
+Lincoln City|OR|5
+Lodi|CA|5
+Louisville|OH|5
+Loves Park|IL|5
+Mankato|MN|5
+Marana|AZ|5
+Marco Island|FL|5
+Maricopa|AZ|5
+Marion|IL|5
+Mascoutah|IL|5
+Mechanicsvlle|VA|5
+Mena|AR|5
+Menasha|WI|5
+Merrimack|NH|5
+Merritt Island|FL|5
+Middlefield|OH|5
+Milton|VT|5
+Minnetonka|MN|5
+Monroe|OH|5
+Montrose|CO|5
+Moraine|OH|5
+Mount Vernon|WA|5
+Murrysville|PA|5
+Myrtle Creek|OR|5
+Natchez|MS|5
+Navarre|FL|5
+New Britain|CT|5
+New London|CT|5
+New Milford|CT|5
+Newberg|OR|5
+Newport|OR|5
+Niles|IL|5
+Normal|IL|5
+North Olmsted|OH|5
+Northbrook|IL|5
+Oak Harbor|WA|5
+Oakdale|MN|5
+Oakland Park|FL|5
+Oldsmar|FL|5
+Oneonta|NY|5
+Orange|TX|5
+Orange Beach|AL|5
+Oshkosh|WI|5
+Oswego|IL|5
+Oviedo|FL|5
+Pacific|WA|5
+Palmetto|FL|5
+Paris|KY|5
+Parkland|WA|5
+Paso Robles|CA|5
+Payson|AZ|5
+Pharr|TX|5
+Phenix City|AL|5
+Pineville|NC|5
+Pinson|AL|5
+Pittsburg|CA|5
+Plantation|FL|5
+Port Clinton|OH|5
+Port Neches|TX|5
+Port Washington|WI|5
+Princeton|TX|5
+Pt Charlotte|FL|5
+Ralston|NE|5
+Ramsey|MN|5
+Rigby|ID|5
+Riverdale|GA|5
+Rncho Cordova|CA|5
+Robertsdale|AL|5
+Rockledge|FL|5
+Rome|NY|5
+Rosemount|MN|5
+Saint Ann|MO|5
+Salisbury|MD|5
+San Clemente|CA|5
+San Luis Obispo|CA|5
+Sandy|OR|5
+Sanford|FL|5
+Sanford|NC|5
+Santa Barbara|CA|5
+Santee|CA|5
+Saratoga Spgs|NY|5
+Schertz|TX|5
+Sedona|AZ|5
+Severn|MD|5
+Sherman|TX|5
+Shingle Springs|CA|5
+Shoreline|WA|5
+Shrewsbury|MA|5
+Sidney|NE|5
+Soldotna|AK|5
+South Saint Paul|MN|5
+South San Francisco|CA|5
+Spanish Fort|AL|5
+Spencerport|NY|5
+Spring Hill|TN|5
+Springfield|MA|5
+Stow|OH|5
+Stuart|FL|5
+Suffolk|VA|5
+Sugar Hill|GA|5
+Sultan|WA|5
+Summerfield|FL|5
+Sumner|WA|5
+Tallmadge|OH|5
+Taylor|MI|5
+Temple|TX|5
+Terre Haute|IN|5
+Thousand Oaks|CA|5
+Tifton|GA|5
+Titusville|FL|5
+Troy|IL|5
+Turlock|CA|5
+Union|MO|5
+Valley|NE|5
+Van Nuys|CA|5
+Venice|FL|5
+Vestal|NY|5
+Warrenton|MO|5
+Watertown|CT|5
+Wellington|CO|5
+Wells|ME|5
+West Boylston|MA|5
+West Chester|OH|5
+West Haven|CT|5
+West Memphis|AR|5
+West Plains|MO|5
+West Sacramento|CA|5
+Westborough|MA|5
+Westlake Village|CA|5
+Westport|CT|5
+Wheaton|IL|5
+Wheeling|IL|5
+Whittier|CA|5
+Williamsville|NY|5
+Wills Point|TX|5
+Wilmer|AL|5
+Winder|GA|5
+Wisconsin Rapids|WI|5
+Wooster|OH|5
+Wylie|TX|5
+York|NE|5
+York|SC|5

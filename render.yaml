@@ -1,0 +1,24 @@
+# Render.com blueprint. Push this repo to GitHub, then in Render:
+#   New → Blueprint → pick this repo. It reads render.yaml and provisions
+#   the web service + persistent disk automatically.
+#
+# Why Render (or Railway / Fly) and NOT Vercel: this app runs a 30+ minute
+# background scraping thread and keeps state on disk. Vercel's serverless
+# functions are stateless and time-limited (10–300s) with no persistent
+# filesystem, so the scraper cannot run there. A container host can.
+
+services:
+  - type: web
+    name: hos-lead-platform
+    runtime: docker
+    plan: starter            # starter has enough RAM for curl_cffi + lxml
+    healthCheckPath: /api/status
+    envVars:
+      - key: DATA_DIR
+        value: /data
+      - key: GOOGLE_PLACES_API_KEY
+        sync: false          # set this in the Render dashboard (secret)
+    disk:
+      name: hos-data
+      mountPath: /data       # matches DATA_DIR — leads.json/state persist here
+      sizeGB: 1

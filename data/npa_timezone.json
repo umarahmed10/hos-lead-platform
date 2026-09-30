@@ -1,0 +1,5602 @@
+{
+  "200": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "201": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NJ",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "202": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "DC",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "203": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "CT",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "204": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "205": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "AL",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "206": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "WA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "207": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "ME",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "208": {
+    "call_window_ist": "8:30 PM IST",
+    "state": "ID",
+    "tz": "America/Denver",
+    "utc_offset_dst": -6,
+    "utc_offset_std": -7
+  },
+  "209": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "210": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "TX",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "211": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "212": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NY",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "213": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "214": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "TX",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "215": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "PA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "216": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "OH",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "217": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "IL",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "218": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "MN",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "219": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "IN",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "220": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "OH",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "221": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "222": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "223": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "PA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "224": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "IL",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "225": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "LA",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "226": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "227": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "228": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "MS",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "229": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "GA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "230": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "231": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "MI",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "232": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "233": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "234": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "OH",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "235": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "236": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "237": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "238": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "239": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "FL",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "240": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "MD",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "241": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "242": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "243": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "244": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "245": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "246": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "247": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "248": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "MI",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "249": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "250": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "251": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "AL",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "252": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NC",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "253": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "WA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "254": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "TX",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "255": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "256": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "AL",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "257": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "258": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "259": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "260": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "IN",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "261": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "262": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "WI",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "263": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "264": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "265": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "266": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "267": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "PA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "268": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "269": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "MI",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "270": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "KY",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "271": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "272": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "PA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "273": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "274": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "275": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "276": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "VA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "277": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "278": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "279": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "280": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "281": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "TX",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "282": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "283": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "284": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "285": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "286": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "287": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "288": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "289": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "290": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "291": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "292": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "293": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "294": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "295": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "296": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "297": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "298": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "299": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "300": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "301": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "MD",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "302": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "DE",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "303": {
+    "call_window_ist": "8:30 PM IST",
+    "state": "CO",
+    "tz": "America/Denver",
+    "utc_offset_dst": -6,
+    "utc_offset_std": -7
+  },
+  "304": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "WV",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "305": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "FL",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "306": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "307": {
+    "call_window_ist": "8:30 PM IST",
+    "state": "WY",
+    "tz": "America/Denver",
+    "utc_offset_dst": -6,
+    "utc_offset_std": -7
+  },
+  "308": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "NE",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "309": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "IL",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "310": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "311": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "312": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "IL",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "313": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "MI",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "314": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "MO",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "315": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NY",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "316": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "KS",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "317": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "IN",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "318": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "LA",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "319": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "IA",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "320": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "MN",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "321": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "FL",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "322": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "323": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "324": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "325": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "TX",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "326": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "327": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "328": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "329": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "330": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "OH",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "331": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "IL",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "332": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NY",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "333": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "334": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "AL",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "335": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "336": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NC",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "337": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "LA",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "338": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "339": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "MA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "340": {
+    "call_window_ist": "5:30 PM IST",
+    "state": "VI",
+    "tz": "America/Puerto_Rico",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -4
+  },
+  "341": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "342": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "343": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "344": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "345": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "346": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "TX",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "347": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NY",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "348": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "349": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "350": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "351": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "MA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "352": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "FL",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "353": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "354": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "355": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "356": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "357": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "358": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "359": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "360": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "WA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "361": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "TX",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "362": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "363": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NY",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "364": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "KY",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "365": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "366": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "367": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "368": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "369": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "370": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "371": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "372": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "373": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "374": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "375": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "376": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "377": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "378": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "379": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "380": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "OH",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "381": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "382": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "383": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "384": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "385": {
+    "call_window_ist": "8:30 PM IST",
+    "state": "UT",
+    "tz": "America/Denver",
+    "utc_offset_dst": -6,
+    "utc_offset_std": -7
+  },
+  "386": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "FL",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "387": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "388": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "389": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "390": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "391": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "392": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "393": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "394": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "395": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "396": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "397": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "398": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "399": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "400": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "401": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "RI",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "402": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "NE",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "403": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "404": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "GA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "405": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "OK",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "406": {
+    "call_window_ist": "8:30 PM IST",
+    "state": "MT",
+    "tz": "America/Denver",
+    "utc_offset_dst": -6,
+    "utc_offset_std": -7
+  },
+  "407": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "FL",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "408": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "409": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "TX",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "410": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "MD",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "411": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "412": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "PA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "413": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "MA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "414": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "WI",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "415": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "416": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "417": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "MO",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "418": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "419": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "OH",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "420": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "421": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "422": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "423": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "TN",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "424": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "425": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "WA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "426": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "427": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "428": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "429": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "430": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "TX",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "431": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "432": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "TX",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "433": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "434": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "VA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "435": {
+    "call_window_ist": "8:30 PM IST",
+    "state": "UT",
+    "tz": "America/Denver",
+    "utc_offset_dst": -6,
+    "utc_offset_std": -7
+  },
+  "436": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "437": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "438": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "439": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "440": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "OH",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "441": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "442": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "443": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "MD",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "444": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "445": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "PA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "446": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "447": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "IL",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "448": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "449": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "450": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "451": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "452": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "453": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "454": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "455": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "456": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "457": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "458": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "OR",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "459": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "460": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "461": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "462": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "463": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "IN",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "464": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "IL",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "465": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "466": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "467": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "468": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "469": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "TX",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "470": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "GA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "471": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "472": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "473": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "474": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "475": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "CT",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "476": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "477": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "478": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "GA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "479": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "AR",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "480": {
+    "call_window_ist": "8:30 PM IST",
+    "state": "AZ",
+    "tz": "America/Phoenix",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -7
+  },
+  "481": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "482": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "483": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "484": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "PA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "485": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "486": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "487": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "488": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "489": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "490": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "491": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "492": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "493": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "494": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "495": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "496": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "497": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "498": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "499": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "500": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "501": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "AR",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "502": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "KY",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "503": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "OR",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "504": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "LA",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "505": {
+    "call_window_ist": "8:30 PM IST",
+    "state": "NM",
+    "tz": "America/Denver",
+    "utc_offset_dst": -6,
+    "utc_offset_std": -7
+  },
+  "506": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "507": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "MN",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "508": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "MA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "509": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "WA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "510": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "511": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "512": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "TX",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "513": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "OH",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "514": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "515": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "IA",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "516": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NY",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "517": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "MI",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "518": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NY",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "519": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "520": {
+    "call_window_ist": "8:30 PM IST",
+    "state": "AZ",
+    "tz": "America/Phoenix",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -7
+  },
+  "521": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "522": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "523": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "524": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "525": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "526": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "527": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "528": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "529": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "530": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "531": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "NE",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "532": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "533": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "534": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "WI",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "535": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "536": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "537": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "538": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "539": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "OK",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "540": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "VA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "541": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "OR",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "542": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "543": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "544": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "545": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "546": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "547": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "548": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "549": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "550": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "551": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NJ",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "552": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "553": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "554": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "555": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "556": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "557": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "558": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "559": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "560": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "561": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "FL",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "562": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "563": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "IA",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "564": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "WA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "565": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "566": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "567": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "OH",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "568": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "569": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "570": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "PA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "571": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "VA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "572": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "573": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "MO",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "574": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "IN",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "575": {
+    "call_window_ist": "8:30 PM IST",
+    "state": "NM",
+    "tz": "America/Denver",
+    "utc_offset_dst": -6,
+    "utc_offset_std": -7
+  },
+  "576": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "577": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "578": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "579": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "580": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "OK",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "581": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "582": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "583": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "584": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "585": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NY",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "586": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "MI",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "587": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "588": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "589": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "590": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "591": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "592": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "593": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "594": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "595": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "596": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "597": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "598": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "599": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "600": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "601": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "MS",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "602": {
+    "call_window_ist": "8:30 PM IST",
+    "state": "AZ",
+    "tz": "America/Phoenix",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -7
+  },
+  "603": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NH",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "604": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "605": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "SD",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "606": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "KY",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "607": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NY",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "608": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "WI",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "609": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NJ",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "610": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "PA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "611": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "612": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "MN",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "613": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "614": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "OH",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "615": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "TN",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "616": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "MI",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "617": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "MA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "618": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "IL",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "619": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "620": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "KS",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "621": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "622": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "623": {
+    "call_window_ist": "8:30 PM IST",
+    "state": "AZ",
+    "tz": "America/Phoenix",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -7
+  },
+  "624": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "625": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "626": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "627": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "628": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "629": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "TN",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "630": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "IL",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "631": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NY",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "632": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "633": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "634": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "635": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "636": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "MO",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "637": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "638": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "639": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "640": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NJ",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "641": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "IA",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "642": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "643": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "644": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "645": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "646": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NY",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "647": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "648": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "649": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "650": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "651": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "MN",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "652": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "653": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "654": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "655": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "656": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "FL",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "657": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "658": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "659": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "AL",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "660": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "MO",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "661": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "662": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "MS",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "663": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "664": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "665": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "666": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "667": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "MD",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "668": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "669": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "670": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "671": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "672": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "673": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "674": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "675": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "676": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "677": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "678": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "GA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "679": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "680": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NY",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "681": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "WV",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "682": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "TX",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "683": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "684": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "685": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "686": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "687": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "688": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "689": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "FL",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "690": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "691": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "692": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "693": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "694": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "695": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "696": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "697": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "698": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "699": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "700": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "701": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "ND",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "702": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "NV",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "703": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "VA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "704": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NC",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "705": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "706": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "GA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "707": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "708": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "IL",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "709": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "710": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "711": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "712": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "IA",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "713": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "TX",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "714": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "715": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "WI",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "716": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NY",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "717": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "PA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "718": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NY",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "719": {
+    "call_window_ist": "8:30 PM IST",
+    "state": "CO",
+    "tz": "America/Denver",
+    "utc_offset_dst": -6,
+    "utc_offset_std": -7
+  },
+  "720": {
+    "call_window_ist": "8:30 PM IST",
+    "state": "CO",
+    "tz": "America/Denver",
+    "utc_offset_dst": -6,
+    "utc_offset_std": -7
+  },
+  "721": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "722": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "723": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "724": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "PA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "725": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "NV",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "726": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "TX",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "727": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "FL",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "728": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "729": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "730": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "731": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "TN",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "732": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NJ",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "733": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "734": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "MI",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "735": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "736": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "737": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "TX",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "738": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "739": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "740": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "OH",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "741": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "742": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "743": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NC",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "744": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "745": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "746": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "747": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "748": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "749": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "750": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "751": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "752": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "753": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "754": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "FL",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "755": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "756": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "757": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "VA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "758": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "759": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "760": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "761": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "762": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "GA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "763": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "MN",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "764": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "765": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "IN",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "766": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "767": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "768": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "769": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "MS",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "770": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "GA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "771": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "772": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "FL",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "773": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "IL",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "774": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "MA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "775": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "NV",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "776": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "777": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "778": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "779": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "IL",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "780": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "781": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "MA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "782": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "783": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "784": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "785": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "KS",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "786": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "FL",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "787": {
+    "call_window_ist": "5:30 PM IST",
+    "state": "PR",
+    "tz": "America/Puerto_Rico",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -4
+  },
+  "788": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "789": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "790": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "791": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "792": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "793": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "794": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "795": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "796": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "797": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "798": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "799": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "800": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "801": {
+    "call_window_ist": "8:30 PM IST",
+    "state": "UT",
+    "tz": "America/Denver",
+    "utc_offset_dst": -6,
+    "utc_offset_std": -7
+  },
+  "802": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "VT",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "803": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "SC",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "804": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "VA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "805": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "806": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "TX",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "807": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "808": {
+    "call_window_ist": "11:30 PM IST",
+    "state": "HI",
+    "tz": "Pacific/Honolulu",
+    "utc_offset_dst": -10,
+    "utc_offset_std": -10
+  },
+  "809": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "810": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "MI",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "811": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "812": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "IN",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "813": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "FL",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "814": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "PA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "815": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "IL",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "816": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "MO",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "817": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "TX",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "818": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "819": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "820": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "821": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "822": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "823": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "824": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "825": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "826": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "VA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "827": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "828": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NC",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "829": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "830": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "TX",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "831": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "832": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "TX",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "833": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "834": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "835": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "PA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "836": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "837": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "838": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NY",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "839": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "SC",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "840": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "841": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "842": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "843": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "SC",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "844": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "845": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NY",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "846": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "847": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "IL",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "848": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NJ",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "849": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "850": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "FL",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "851": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "852": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "853": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "854": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "SC",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "855": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "856": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NJ",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "857": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "MA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "858": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "859": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "KY",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "860": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "CT",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "861": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "IL",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "862": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NJ",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "863": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "FL",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "864": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "SC",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "865": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "TN",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "866": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "867": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "868": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "869": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "870": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "AR",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "871": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "872": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "IL",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "873": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "874": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "875": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "876": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "877": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "878": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "PA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "879": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "880": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "881": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "882": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "883": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "884": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "885": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "886": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "887": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "888": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "889": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "890": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "891": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "892": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "893": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "894": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "895": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "896": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "897": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "898": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "899": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "900": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "901": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "TN",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "902": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "903": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "TX",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "904": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "FL",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "905": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "906": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "MI",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "907": {
+    "call_window_ist": "10:30 PM IST",
+    "state": "AK",
+    "tz": "America/Anchorage",
+    "utc_offset_dst": -8,
+    "utc_offset_std": -9
+  },
+  "908": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NJ",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "909": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "910": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NC",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "911": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "912": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "GA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "913": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "KS",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "914": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NY",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "915": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "TX",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "916": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "917": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NY",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "918": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "OK",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "919": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NC",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "920": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "WI",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "921": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "922": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "923": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "924": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "925": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "926": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "927": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "928": {
+    "call_window_ist": "8:30 PM IST",
+    "state": "AZ",
+    "tz": "America/Phoenix",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -7
+  },
+  "929": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NY",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "930": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "IN",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "931": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "TN",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "932": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "933": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "934": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NY",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "935": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "936": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "TX",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "937": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "OH",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "938": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "AL",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "939": {
+    "call_window_ist": "5:30 PM IST",
+    "state": "PR",
+    "tz": "America/Puerto_Rico",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -4
+  },
+  "940": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "TX",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "941": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "FL",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "942": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "943": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "GA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "944": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "945": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "946": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "947": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "MI",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "948": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "VA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "949": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "950": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "951": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "CA",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "952": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "MN",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "953": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "954": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "FL",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "955": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "956": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "TX",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "957": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "958": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "959": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "CT",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "960": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "961": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "962": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "963": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "964": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "965": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "966": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "967": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "968": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "969": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "970": {
+    "call_window_ist": "8:30 PM IST",
+    "state": "CO",
+    "tz": "America/Denver",
+    "utc_offset_dst": -6,
+    "utc_offset_std": -7
+  },
+  "971": {
+    "call_window_ist": "9:30 PM IST",
+    "state": "OR",
+    "tz": "America/Los_Angeles",
+    "utc_offset_dst": -7,
+    "utc_offset_std": -8
+  },
+  "972": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "TX",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "973": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NJ",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "974": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "975": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "976": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "977": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "978": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "MA",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "979": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "TX",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "980": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NC",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "981": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "982": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "983": {
+    "call_window_ist": "8:30 PM IST",
+    "state": "CO",
+    "tz": "America/Denver",
+    "utc_offset_dst": -6,
+    "utc_offset_std": -7
+  },
+  "984": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "NC",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "985": {
+    "call_window_ist": "7:30 PM IST",
+    "state": "LA",
+    "tz": "America/Chicago",
+    "utc_offset_dst": -5,
+    "utc_offset_std": -6
+  },
+  "986": {
+    "call_window_ist": "8:30 PM IST",
+    "state": "ID",
+    "tz": "America/Denver",
+    "utc_offset_dst": -6,
+    "utc_offset_std": -7
+  },
+  "987": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "988": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "989": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "MI",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "990": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "991": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "992": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "993": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "994": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "995": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "996": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "997": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "998": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  },
+  "999": {
+    "call_window_ist": "6:30 PM IST",
+    "state": "",
+    "tz": "America/New_York",
+    "utc_offset_dst": -4,
+    "utc_offset_std": -5
+  }
+}

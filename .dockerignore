@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+data/
+.deps_installed
+*.bak
+static/index.html.bak
+.git/
+.DS_Store
+*.zip
+venv/
+.venv/

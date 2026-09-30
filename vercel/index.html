@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>HOS · Cloud Companion</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Space+Grotesk:wght@300;400;500;600;700&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --K:#111111;--W:#F3F1EC;--G2:#2A2A2A;--SL:#727272;--BZ:#8B6B3E;--GR:#5A9B6B;
+    --rw:rgba(243,241,236,0.06);
+    --F0:'Cormorant Garamond',Georgia,serif;--FG:'Space Grotesk',system-ui,sans-serif;
+    --F1:'DM Sans',system-ui,sans-serif;--FM:'DM Mono','Courier New',monospace;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{background:var(--K);color:var(--W);font-family:var(--F1);font-size:14px;line-height:1.65;-webkit-font-smoothing:antialiased;min-height:100vh;}
+  body::before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;background-image:linear-gradient(rgba(243,241,236,.02) 1px,transparent 1px),linear-gradient(90deg,rgba(243,241,236,.02) 1px,transparent 1px);background-size:54px 54px;}
+  body::after{content:'';position:fixed;top:-10%;right:-6%;width:460px;height:460px;z-index:0;background:radial-gradient(circle at center,rgba(139,107,62,0.12) 0%,transparent 70%);pointer-events:none;}
+  .wrap{position:relative;z-index:1;max-width:1080px;margin:0 auto;padding:46px 30px 80px;}
+
+  .top{display:flex;align-items:center;gap:12px;margin-bottom:42px;}
+  .top .word{font-family:var(--F0);font-weight:400;font-size:28px;letter-spacing:.005em;line-height:1;}
+  .top .sub{font-family:var(--FM);font-size:8.5px;letter-spacing:.18em;text-transform:uppercase;color:rgba(139,107,62,0.6);margin-top:3px;}
+
+  .seclabel{font-family:var(--FM);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:rgba(139,107,62,0.5);margin-bottom:12px;}
+  h1{font-family:var(--F0);font-weight:300;font-style:italic;font-size:clamp(38px,6vw,64px);line-height:.95;letter-spacing:-.01em;margin:0;}
+  .lede{font-family:var(--F1);font-size:15px;color:rgba(243,241,236,0.45);margin-top:16px;max-width:560px;}
+  .lede b{color:rgba(243,241,236,0.75);font-weight:500;}
+
+  .note{margin-top:22px;background:rgba(139,107,62,0.06);border:1px solid rgba(139,107,62,0.22);border-left:2px solid var(--BZ);border-radius:8px;padding:13px 18px;font-family:var(--FM);font-size:11px;letter-spacing:.02em;color:rgba(243,241,236,0.6);}
+
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:34px;}
+  @media(max-width:840px){.grid{grid-template-columns:1fr;}}
+  .panel{background:rgba(22,22,22,0.7);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid var(--rw);border-radius:12px;padding:26px;display:flex;flex-direction:column;}
+  .panel.primary{border-top:2px solid var(--BZ);}
+  .panel h2{font-family:var(--FG);font-size:17px;font-weight:500;letter-spacing:-.015em;margin:0 0 6px;}
+  .panel .pdesc{font-family:var(--F1);font-size:13px;color:rgba(243,241,236,0.4);margin:0 0 18px;line-height:1.5;}
+
+  .label{font-family:var(--FM);font-size:9px;letter-spacing:.13em;text-transform:uppercase;color:rgba(243,241,236,0.3);margin:14px 0 7px;}
+  .filechooser{display:block;padding:14px;background:rgba(17,17,17,0.5);border:1px dashed rgba(243,241,236,0.14);border-radius:8px;font-family:var(--FM);font-size:11px;color:rgba(243,241,236,0.45);cursor:pointer;text-align:center;transition:all .2s;}
+  .filechooser:hover{border-color:rgba(139,107,62,0.5);color:var(--W);}
+  input[type="file"]{display:none;}
+  .field{width:100%;background:rgba(17,17,17,0.6);color:var(--W);border:1px solid var(--rw);border-radius:8px;padding:10px 12px;font-family:var(--FM);font-size:12px;outline:none;}
+  .field:focus{border-color:rgba(139,107,62,0.5);}
+  textarea.field{resize:vertical;line-height:1.5;}
+  .check{display:flex;align-items:center;gap:8px;font-family:var(--F1);font-size:12px;color:rgba(243,241,236,0.5);margin-top:12px;}
+  input[type=checkbox]{accent-color:var(--BZ);}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;background:transparent;color:rgba(243,241,236,0.5);border:1px solid rgba(243,241,236,0.1);padding:12px 20px;border-radius:8px;font-family:var(--FG);font-size:13px;font-weight:500;letter-spacing:-.01em;cursor:pointer;transition:all .2s;}
+  .btn:hover{border-color:rgba(243,241,236,0.25);color:var(--W);}
+  .btn:disabled{opacity:.4;cursor:not-allowed;}
+  .btn.primary{background:var(--BZ);color:var(--W);border:none;font-weight:600;}
+  .btn.primary:hover{background:#9c7846;box-shadow:0 6px 24px rgba(139,107,62,0.28);}
+  .btn.block{width:100%;margin-top:auto;}
+  .btn.small{padding:9px 14px;font-size:11px;}
+
+  .status{font-family:var(--FM);font-size:11px;letter-spacing:.03em;margin-top:12px;min-height:16px;color:rgba(243,241,236,0.4);}
+  .status.ok{color:var(--GR);} .status.bad{color:#c46;} .status.work{color:var(--BZ);}
+
+  .bar{height:4px;background:rgba(243,241,236,0.06);border-radius:2px;overflow:hidden;margin-top:10px;display:none;}
+  .bar .fill{height:100%;background:var(--BZ);width:0%;transition:width .3s;}
+
+  .results{margin-top:16px;max-height:280px;overflow:auto;border:1px solid var(--rw);border-radius:8px;display:none;}
+  table{width:100%;border-collapse:collapse;font-size:11.5px;}
+  th{position:sticky;top:0;background:#161616;font-family:var(--FM);font-size:8.5px;letter-spacing:.1em;text-transform:uppercase;color:rgba(243,241,236,0.4);text-align:left;padding:9px 12px;font-weight:500;}
+  td{padding:8px 12px;border-top:1px solid var(--rw);font-family:var(--F1);color:rgba(243,241,236,0.7);}
+  td.num{font-family:var(--FG);font-weight:600;letter-spacing:-.02em;}
+  .pill{font-family:var(--FM);font-size:8.5px;letter-spacing:.05em;padding:2px 8px;border-radius:99px;text-transform:uppercase;}
+  .pill.found{background:rgba(90,155,107,0.14);color:var(--GR);}
+  .pill.low_confidence{background:rgba(139,107,62,0.14);color:var(--BZ);}
+  .pill.not_found,.pill.error{background:rgba(150,80,80,0.16);color:#c77;}
+
+  .foot{margin-top:46px;font-family:var(--FM);font-size:9px;letter-spacing:.08em;color:rgba(243,241,236,0.22);text-align:center;}
+  .toast{position:fixed;bottom:24px;right:24px;background:rgba(26,26,26,0.96);border:1px solid rgba(243,241,236,0.1);border-radius:8px;padding:12px 18px;font-family:var(--FM);font-size:11px;color:var(--W);z-index:100;opacity:0;transform:translateY(10px);transition:.3s;pointer-events:none;}
+  .toast.show{opacity:1;transform:translateY(0);}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <svg viewBox="0 0 44 56" style="height:34px;width:auto;"><rect x="0" y="0" width="9" height="56" fill="#F3F1EC"/><rect x="35" y="0" width="9" height="56" fill="#F3F1EC"/><rect x="0" y="24" width="44" height="2" fill="#8B6B3E"/></svg>
+    <div><div class="word">HOS</div><div class="sub">Demand Infrastructure</div></div>
+  </div>
+
+  <div class="seclabel">02 / Cloud Companion</div>
+  <h1>Build the<br>deliverable.</h1>
+  <div class="lede">The scraper runs where it can hold state. This is the cloud half: <b>build cold-calling dashboards</b> and <b>check Google reviews</b> on demand. No install, no server to babysit.</div>
+  <div class="note">Stateless by design. The BBB sweep needs a long-running process, so it stays on your local machine or container host. Everything here is request → response.</div>
+
+  <div class="grid">
+    <!-- Build Dashboard -->
+    <div class="panel primary">
+      <h2>Build Dashboard</h2>
+      <p class="pdesc">Drop a leads JSON (v2's <code>leads.json</code> or an exported array). Get back the full XLSX: Dashboard, Active Leads, Call Queue, Callbacks, with the Call At (IST) column baked in.</p>
+
+      <div class="label">Leads JSON</div>
+      <label class="filechooser" for="leadsFile"><span id="leadsName">Choose leads.json</span></label>
+      <input id="leadsFile" type="file" accept=".json" onchange="onLeads()" />
+
+      <div class="label">Existing dashboard to merge into (optional)</div>
+      <label class="filechooser" for="mergeFile"><span id="mergeName">Choose existing .xlsx</span></label>
+      <input id="mergeFile" type="file" accept=".xlsx" onchange="onMerge()" />
+
+      <label class="check"><input id="inclGU" type="checkbox" checked /><span>include unverified generic categories</span></label>
+
+      <div id="buildStatus" class="status"></div>
+      <button class="btn primary block" onclick="buildDashboard()">Build My Dashboard →</button>
+    </div>
+
+    <!-- Check Reviews -->
+    <div class="panel">
+      <h2>Check Google Reviews</h2>
+      <p class="pdesc">One business per line: <code>Company, City, ST</code>. Processed in safe batches so it never trips the serverless timeout. Revenue is the KPI; reviews are the signal.</p>
+
+      <div class="label">Google Places API Key</div>
+      <input id="apiKey" type="password" class="field" placeholder="AIza…" autocomplete="off" />
+
+      <div class="label">Businesses — one per line</div>
+      <textarea id="bizList" class="field" rows="5" placeholder="Acme Plumbing, Houston, TX&#10;Reliable HVAC, Denver, CO"></textarea>
+
+      <div id="revStatus" class="status"></div>
+      <div class="bar" id="revBar"><div class="fill" id="revFill"></div></div>
+      <div class="results" id="revResults"><table id="revTable"><thead><tr><th>Company</th><th>Reviews</th><th>Rating</th><th>Status</th></tr></thead><tbody></tbody></table></div>
+      <div style="display:flex;gap:8px;margin-top:14px;">
+        <button class="btn small" onclick="testKey()">CHECK KEY</button>
+        <button class="btn primary block" style="margin-top:0;" onclick="runReviews()">Run Review Check →</button>
+      </div>
+      <button class="btn small block" id="dlCsv" style="display:none;margin-top:8px;" onclick="downloadCsv()">↓ Download results CSV</button>
+    </div>
+  </div>
+
+  <div class="foot">HOS Automations · Cloud Companion · Predictable calls. Measurable jobs.</div>
+</div>
+<div id="toast" class="toast"></div>
+
+<script>
+const API = (typeof window!=='undefined' && window.HOS_API_BASE) ? window.HOS_API_BASE : '';
+let leadsData=null, mergeB64=null, lastResults=[];
+
+function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2600);}
+function $(id){return document.getElementById(id);}
+
+function onLeads(){const f=$('leadsFile').files[0];if(!f)return;$('leadsName').textContent=f.name;
+  const r=new FileReader();r.onload=()=>{try{leadsData=JSON.parse(r.result);if(!Array.isArray(leadsData)&&leadsData.leads)leadsData=leadsData.leads;toast(`Loaded ${leadsData.length} leads`);}catch(e){toast('Invalid JSON');leadsData=null;}};r.readAsText(f);}
+function onMerge(){const f=$('mergeFile').files[0];if(!f)return;$('mergeName').textContent=f.name;
+  const r=new FileReader();r.onload=()=>{mergeB64=r.result.split(',')[1];toast('Existing dashboard loaded');};r.readAsDataURL(f);}
+
+async function buildDashboard(){
+  if(!leadsData||!leadsData.length){$('buildStatus').className='status bad';$('buildStatus').textContent='Load a leads JSON first.';return;}
+  $('buildStatus').className='status work';$('buildStatus').textContent='Building…';
+  try{
+    const res=await fetch(`${API}/api/build_dashboard`,{method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({leads:leadsData,existing_xlsx_b64:mergeB64,include_generic_unverified:$('inclGU').checked})});
+    const j=await res.json();
+    if(!j.ok)throw new Error(j.error||'build failed');
+    const bin=atob(j.xlsx_b64);const arr=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)arr[i]=bin.charCodeAt(i);
+    const blob=new Blob([arr],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});
+    const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='Cold_Calling_Dashboard.xlsx';a.click();
+    $('buildStatus').className='status ok';$('buildStatus').textContent=`Built ${j.total} leads → downloaded.`;
+  }catch(e){$('buildStatus').className='status bad';$('buildStatus').textContent=String(e.message||e);}
+}
+
+function parseBiz(){return $('bizList').value.split('\n').map(l=>l.trim()).filter(Boolean).map(l=>{
+  const parts=l.split(',').map(s=>s.trim());
+  return {company:parts[0]||'',city:parts[1]||'',state:parts[2]||''};});}
+
+async function testKey(){
+  const key=$('apiKey').value.trim();if(!key){$('revStatus').className='status bad';$('revStatus').textContent='Enter a key.';return;}
+  $('revStatus').className='status work';$('revStatus').textContent='Checking key…';
+  try{const res=await fetch(`${API}/api/validate_key`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({api_key:key})});
+    const j=await res.json();$('revStatus').className='status '+(j.valid?'ok':'bad');$('revStatus').textContent=j.message||(j.valid?'Key valid':'Invalid key');
+  }catch(e){$('revStatus').className='status bad';$('revStatus').textContent=String(e);}
+}
+
+async function runReviews(){
+  const key=$('apiKey').value.trim();const biz=parseBiz();
+  if(!key){$('revStatus').className='status bad';$('revStatus').textContent='Enter an API key.';return;}
+  if(!biz.length){$('revStatus').className='status bad';$('revStatus').textContent='Add at least one business.';return;}
+  const BATCH=8;lastResults=[];$('revTable').querySelector('tbody').innerHTML='';
+  $('revResults').style.display='block';$('revBar').style.display='block';$('dlCsv').style.display='none';
+  $('revStatus').className='status work';
+  for(let i=0;i<biz.length;i+=BATCH){
+    const chunk=biz.slice(i,i+BATCH);
+    $('revStatus').textContent=`Checking ${i+1}–${Math.min(i+BATCH,biz.length)} of ${biz.length}…`;
+    try{
+      const res=await fetch(`${API}/api/check_reviews`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({api_key:key,businesses:chunk})});
+      const j=await res.json();
+      if(!j.ok)throw new Error(j.error||'check failed');
+      j.results.forEach(r=>{lastResults.push(r);addRow(r);});
+    }catch(e){$('revStatus').className='status bad';$('revStatus').textContent=String(e.message||e);return;}
+    $('revFill').style.width=`${Math.min(100,Math.round((i+BATCH)/biz.length*100))}%`;
+  }
+  $('revFill').style.width='100%';$('revStatus').className='status ok';
+  const found=lastResults.filter(r=>r.status==='found'||r.status==='low_confidence').length;
+  $('revStatus').textContent=`Done · ${found}/${lastResults.length} matched on Google.`;
+  $('dlCsv').style.display='block';
+}
+
+function addRow(r){
+  const tb=$('revTable').querySelector('tbody');const tr=document.createElement('tr');
+  tr.innerHTML=`<td>${r.company}</td><td class="num">${r.reviews??'—'}</td><td class="num">${r.rating??'—'}</td><td><span class="pill ${r.status}">${(r.status||'').replace('_',' ')}</span></td>`;
+  tb.appendChild(tr);
+}
+
+function downloadCsv(){
+  const rows=[['Company','Reviews','Rating','Status'],...lastResults.map(r=>[r.company,r.reviews??'',r.rating??'',r.status])];
+  const csv=rows.map(r=>r.map(c=>`"${String(c).replace(/"/g,'""')}"`).join(',')).join('\n');
+  const blob=new Blob([csv],{type:'text/csv'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='review_results.csv';a.click();
+}
+</script>
+</body>
+</html>

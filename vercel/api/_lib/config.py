@@ -1,0 +1,1 @@
+PLACES_API_DELAY = 0.2

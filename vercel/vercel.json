@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/check_reviews.py": { "maxDuration": 60 },
+    "api/build_dashboard.py": { "maxDuration": 60 },
+    "api/validate_key.py": { "maxDuration": 15 }
+  }
+}

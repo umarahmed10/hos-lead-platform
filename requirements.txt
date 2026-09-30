@@ -1,0 +1,28 @@
+# HOS Scraper Master — v3 stack (FastAPI/async, replaces Flask v2)
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+aiosqlite>=0.20.0
+pydantic>=2.7.0
+structlog>=24.1.0
+
+# HTTP scraping
+aiohttp>=3.9.0
+# BBB's Cloudflare bot management rejects plain HTTP clients at the TLS
+# handshake via JA3/JA4 fingerprinting. curl_cffi wraps libcurl-impersonate
+# and mimics real browser TLS handshakes — required for agents/bbb.py.
+curl_cffi>=0.7.0
+brotli>=1.1.0
+zstandard>=0.22.0
+
+# JS-rendered sources (Thumbtack, Google Maps enrichment)
+playwright>=1.44.0
+
+# Dedup
+pybloom-live>=4.0.0
+
+# Export
+gspread>=6.1.0
+openpyxl>=3.1.2
+
+# Production ASGI server for container deploys (Render / Railway / Fly).
+# Single process, async — no multiple workers, no Celery, no Redis.

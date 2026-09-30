@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>HOS Lead Intelligence — Pipeline Theater</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Space+Grotesk:wght@400;500;700&family=DM+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+/* ── HOS Brand v4 ─────────────────────────────────────────────────── */
+:root{
+  --black:#111111; --bone:#F3F1EC; --bronze:#8B6B3E; --steel:#355C7D;
+  --green:#5A9B6B; --red:#C0514A; --hair:#2A2A2A;
+  --dim:#7A7770; --panel:#161616; --panel2:#1C1C1C;
+  --serif:'Cormorant Garamond',serif;
+  --display:'Space Grotesk',sans-serif;
+  --body:'DM Sans',sans-serif;
+  --mono:'DM Mono',monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--black);color:var(--bone);font-family:var(--body);
+  -webkit-font-smoothing:antialiased;}
+body{padding:0 0 120px 0;overflow-x:hidden;}
+a{color:var(--steel);text-decoration:none;}
+.label{font-family:var(--mono);text-transform:uppercase;letter-spacing:.15em;
+  font-size:10px;color:var(--dim);}
+
+/* ── header ───────────────────────────────────────────────────────── */
+header{display:flex;align-items:baseline;justify-content:space-between;
+  padding:26px 40px 18px;border-bottom:1px solid var(--hair);}
+.wordmark{font-family:var(--serif);font-weight:600;font-size:30px;
+  letter-spacing:.02em;color:var(--bone);}
+.wordmark .accent{color:var(--bronze);}
+.subwm{font-family:var(--mono);font-size:10px;letter-spacing:.32em;
+  color:var(--dim);text-transform:uppercase;margin-top:4px;}
+.headright{display:flex;align-items:center;gap:18px;}
+.pill{font-family:var(--mono);font-size:11px;letter-spacing:.18em;
+  text-transform:uppercase;padding:7px 16px;border-radius:999px;
+  border:1px solid var(--steel);color:var(--steel);
+  background:rgba(53,92,125,.08);}
+.pill.running{color:var(--green);border-color:var(--green);
+  background:rgba(90,155,107,.08);animation:pulse 2s ease-in-out infinite;}
+.pill.paused{color:var(--bronze);border-color:var(--bronze);
+  background:rgba(139,107,62,.08);}
+@keyframes pulse{
+  0%,100%{box-shadow:0 0 0 0 rgba(90,155,107,0);}
+  50%{box-shadow:0 0 0 8px rgba(90,155,107,.15);}
+}
+.uptime{font-family:var(--mono);font-size:11px;color:var(--dim);}
+
+/* ── pipeline strip ───────────────────────────────────────────────── */
+.theater{position:relative;padding:40px 40px 22px;}
+#flow{position:absolute;inset:0;pointer-events:none;z-index:1;}
+.stages{position:relative;z-index:2;display:grid;
+  grid-template-columns:1fr auto 1fr auto 1fr auto 1fr;align-items:stretch;gap:0;}
+.stage{background:var(--panel);border:1px solid var(--hair);border-radius:14px;
+  padding:20px 22px 18px;min-height:128px;display:flex;flex-direction:column;
+  justify-content:space-between;transition:border-color .4s,opacity .4s;}
+.stage.idle{opacity:.5;}
+.stage.hot{border-color:var(--bronze);}
+.stage .stname{font-family:var(--mono);font-size:11px;letter-spacing:.2em;
+  color:var(--bone);text-transform:uppercase;}
+.stage .stnum{font-family:var(--display);font-weight:700;font-size:42px;
+  line-height:1;color:var(--bone);margin-top:8px;font-variant-numeric:tabular-nums;}
+.stage .stsub{font-family:var(--mono);font-size:10px;letter-spacing:.12em;
+  color:var(--dim);text-transform:uppercase;margin-top:6px;min-height:14px;}
+.stage .stsub b{color:var(--bronze);font-weight:500;}
+.stage .stsub i{color:var(--steel);font-style:normal;}
+.arrow{display:flex;align-items:center;justify-content:center;width:54px;
+  color:var(--hair);font-size:22px;font-family:var(--mono);}
+
+/* ── sources strip ────────────────────────────────────────────────── */
+.sources{display:flex;gap:14px;flex-wrap:wrap;padding:6px 40px 24px;}
+.src{flex:1 1 200px;background:var(--panel);border:1px solid var(--hair);
+  border-radius:10px;padding:12px 14px;}
+.src .top{display:flex;justify-content:space-between;align-items:baseline;}
+.src .nm{font-family:var(--mono);font-size:11px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--bone);}
+.src .ct{font-family:var(--display);font-size:15px;color:var(--bronze);}
+.src.blocked .nm{color:var(--red);}
+.bar{height:4px;background:var(--hair);border-radius:3px;margin-top:9px;overflow:hidden;}
+.bar > i{display:block;height:100%;width:0;background:var(--bronze);
+  border-radius:3px;transition:width .5s ease;}
+.src .meta{font-family:var(--mono);font-size:9px;letter-spacing:.1em;
+  color:var(--dim);margin-top:7px;text-transform:uppercase;}
+
+/* ── KPI strip ────────────────────────────────────────────────────── */
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;padding:4px 40px 26px;}
+.kpi{background:var(--panel);border:1px solid var(--hair);border-radius:12px;
+  padding:18px 20px;}
+.kpi.a{border-left:3px solid var(--bronze);}
+.kpi.b{border-left:3px solid var(--steel);}
+.kpi .num{font-family:var(--display);font-weight:700;font-size:46px;line-height:1;
+  color:var(--bone);font-variant-numeric:tabular-nums;}
+.kpi.a .num{color:var(--bronze);} .kpi.b .num{color:var(--steel);}
+.kpi .lbl{font-family:var(--mono);font-size:11px;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--dim);margin-top:10px;}
+
+/* ── two-column: log + table ──────────────────────────────────────── */
+.grid{display:grid;grid-template-columns:340px 1fr;gap:18px;padding:6px 40px 40px;}
+.card{background:var(--panel);border:1px solid var(--hair);border-radius:12px;}
+.card > h3{font-family:var(--mono);font-size:11px;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--dim);padding:15px 18px;
+  border-bottom:1px solid var(--hair);font-weight:500;}
+
+/* activity log */
+#log{height:560px;overflow-y:auto;padding:8px 0;cursor:pointer;}
+#log.paused{outline:1px solid rgba(139,107,62,.25);}
+.ev{font-family:var(--mono);font-size:11px;letter-spacing:.04em;
+  padding:4px 18px;display:flex;gap:10px;animation:slidein .35s ease;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+@keyframes slidein{from{opacity:0;transform:translateY(-8px);}to{opacity:1;transform:none;}}
+.ev .t{color:var(--dim);flex:0 0 auto;}
+.ev .m{overflow:hidden;text-overflow:ellipsis;}
+.ev.source .m{color:var(--bronze);}
+.ev.dedup  .m{color:var(--dim);}
+.ev.enrich .m{color:var(--steel);}
+.ev.score  .m{color:var(--green);}
+.ev.score.skip .m{color:var(--dim);}
+.ev.warn   .m{color:var(--red);}
+
+/* leads table */
+.filters{display:flex;gap:10px;flex-wrap:wrap;align-items:center;
+  padding:13px 18px;border-bottom:1px solid var(--hair);}
+.filters select,.filters input[type=text]{background:var(--panel2);
+  border:1px solid var(--hair);color:var(--bone);font-family:var(--mono);
+  font-size:11px;padding:7px 10px;border-radius:7px;letter-spacing:.06em;}
+.filters input[type=text]{min-width:120px;}
+.filters label{font-family:var(--mono);font-size:10px;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--dim);display:flex;align-items:center;gap:6px;}
+.filters .spacer{flex:1;}
+.filters .cnt{font-family:var(--mono);font-size:11px;color:var(--bronze);}
+.twrap{max-height:520px;overflow:auto;}
+table{width:100%;border-collapse:collapse;}
+th{position:sticky;top:0;background:var(--panel2);font-family:var(--mono);
+  font-size:9px;letter-spacing:.13em;text-transform:uppercase;color:var(--dim);
+  text-align:left;padding:10px 12px;border-bottom:1px solid var(--hair);z-index:1;}
+td{font-family:var(--body);font-size:12.5px;color:var(--bone);
+  padding:9px 12px;border-bottom:1px solid #1d1d1d;}
+tbody tr{border-left:3px solid transparent;cursor:pointer;transition:background .15s;}
+tbody tr.A{border-left-color:var(--bronze);}
+tbody tr.B{border-left-color:var(--steel);}
+tbody tr:hover{background:#1b1b1b;}
+td .tier{font-family:var(--mono);font-size:10px;letter-spacing:.1em;}
+td.A .tier{color:var(--bronze);} td.B .tier{color:var(--steel);}
+.lic{color:var(--green);font-weight:600;}
+.num-c{font-family:var(--mono);font-variant-numeric:tabular-nums;}
+.detail td{background:#0d0d0d;}
+.detail pre{font-family:var(--mono);font-size:11px;color:var(--steel);
+  white-space:pre-wrap;word-break:break-word;padding:6px 0;}
+.viewlink{font-family:var(--mono);font-size:9px;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--bronze);opacity:0;transition:opacity .15s;}
+tbody tr:hover .viewlink{opacity:1;}
+
+/* ── controls dock ────────────────────────────────────────────────── */
+.dock{position:fixed;left:24px;bottom:24px;z-index:30;background:var(--panel2);
+  border:1px solid var(--hair);border-radius:14px;padding:14px;display:flex;
+  flex-direction:column;gap:9px;width:188px;box-shadow:0 14px 40px rgba(0,0,0,.5);}
+.dock .dlabel{font-family:var(--mono);font-size:9px;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--dim);margin-bottom:2px;}
+.btn{font-family:var(--mono);font-size:12px;letter-spacing:.13em;
+  text-transform:uppercase;padding:11px 14px;border-radius:9px;cursor:pointer;
+  border:1px solid transparent;text-align:center;transition:.15s;}
+.btn:hover{transform:translateY(-1px);}
+.btn.start{background:var(--bronze);color:var(--bone);border-color:var(--bronze);}
+.btn.start:hover{background:#9c7a48;}
+.btn.pause{background:transparent;color:var(--bone);border-color:var(--hair);}
+.btn.stop{background:transparent;color:var(--red);border-color:var(--red);}
+.btn.export{background:transparent;color:var(--steel);border-color:var(--steel);
+  font-size:11px;}
+.btn[disabled]{opacity:.35;cursor:not-allowed;transform:none;}
+.hidden{display:none !important;}
+::-webkit-scrollbar{width:9px;height:9px;}
+::-webkit-scrollbar-thumb{background:#2c2c2c;border-radius:5px;}
+::-webkit-scrollbar-track{background:transparent;}
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <div class="wordmark">HOS <span class="accent">LEAD</span> INTELLIGENCE</div>
+    <div class="subwm">Pipeline Theater · Reachability First</div>
+  </div>
+  <div class="headright">
+    <span id="uptime" class="uptime"></span>
+    <span id="pill" class="pill">IDLE</span>
+  </div>
+</header>
+
+<!-- pipeline -->
+<section class="theater">
+  <canvas id="flow"></canvas>
+  <div class="stages" id="stages">
+    <div class="stage idle" data-stage="0">
+      <div class="stname">Scrape</div>
+      <div class="stnum" data-counter="scrape">0</div>
+      <div class="stsub">leads collected</div>
+    </div>
+    <div class="arrow">&#10142;</div>
+    <div class="stage idle" data-stage="1">
+      <div class="stname">Dedup</div>
+      <div class="stnum" data-counter="dedup">0</div>
+      <div class="stsub">merged into existing</div>
+    </div>
+    <div class="arrow">&#10142;</div>
+    <div class="stage idle" data-stage="2">
+      <div class="stname">Enrich</div>
+      <div class="stnum" data-counter="enrich">0</div>
+      <div class="stsub">enriched</div>
+    </div>
+    <div class="arrow">&#10142;</div>
+    <div class="stage idle" data-stage="3">
+      <div class="stname">Score</div>
+      <div class="stnum" data-counter="scored">0</div>
+      <div class="stsub">Tier A <b data-counter="tierA">0</b> · Tier B <i data-counter="tierB">0</i></div>
+    </div>
+  </div>
+</section>
+
+<!-- sources -->
+<section class="sources" id="sources"></section>
+
+<!-- KPI strip -->
+<section class="kpis">
+  <div class="kpi a"><div class="num" data-kpi="tierA">0</div><div class="lbl">Tier A</div></div>
+  <div class="kpi b"><div class="num" data-kpi="tierB">0</div><div class="lbl">Tier B</div></div>
+  <div class="kpi"><div class="num" data-kpi="owners">0</div><div class="lbl">Owners</div></div>
+  <div class="kpi"><div class="num" data-kpi="licensed">0</div><div class="lbl">Licensed</div></div>
+  <div class="kpi"><div class="num" data-kpi="total">0</div><div class="lbl">Total</div></div>
+</section>
+
+<!-- log + table -->
+<section class="grid">
+  <div class="card">
+    <h3>Live Activity</h3>
+    <div id="log" title="hover to pause auto-scroll"></div>
+  </div>
+  <div class="card">
+    <div class="filters">
+      <label>Tier
+        <select id="f-tier"><option value="">All</option><option>A</option><option>B</option></select>
+      </label>
+      <label>Source
+        <select id="f-source">
+          <option value="">All</option><option value="bbb">BBB</option>
+          <option value="state_license_FL">FL License</option>
+          <option value="state_license_NC">NC License</option>
+          <option value="merged">Merged</option>
+        </select>
+      </label>
+      <input id="f-state" type="text" placeholder="State (FL)" maxlength="2" />
+      <input id="f-search" type="text" placeholder="Company…" />
+      <label><input id="f-owner" type="checkbox" /> Has Owner</label>
+      <label><input id="f-lic" type="checkbox" /> Has License</label>
+      <span class="spacer"></span>
+      <span class="cnt" id="rowcount">0</span>
+    </div>
+    <div class="twrap">
+      <table>
+        <thead><tr>
+          <th>Company</th><th>Owner</th><th>Phone</th><th>Tier</th><th>Reach</th>
+          <th>Sig</th><th>Rev</th><th>Rating</th><th>License</th><th>Call At</th>
+          <th>State</th><th>Source(s)</th>
+        </tr></thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- controls -->
+<div class="dock">
+  <div class="dlabel">Pipeline Control</div>
+  <div class="btn start" id="btn-start" onclick="ctl('start')">▶ Start</div>
+  <div class="btn pause" id="btn-pause" onclick="ctl('pause')">❙❙ Pause</div>
+  <div class="btn stop" id="btn-stop" onclick="ctl('stop')">■ Stop</div>
+  <a class="btn export" href="/api/export/xlsx">⭳ Export Final</a>
+  <!-- Push to Sheets intentionally hidden (Phase 7) -->
+</div>
+
+<script>
+"use strict";
+/* ─────────────────────────────────────────────────────────────────────
+   State
+   ───────────────────────────────────────────────────────────────────── */
+const S = {
+  status:"idle", startedAt:null,
+  scrape:0, dedup:0, enrich:0, scored:0, tierA:0, tierB:0,
+  owners:0, licensed:0, total:0,
+  sources:{}, allLeads:[],
+};
+const BLOCKED = new Set(); // reserved for blocked-source styling
+
+/* rolling-digit animator: tween element text from→target over ~220ms */
+const _anim = new WeakMap();
+function rollTo(el, target){
+  if(!el) return;
+  target = Math.round(target||0);
+  const from = _anim.get(el) ?? (parseInt(el.textContent.replace(/\D/g,""),10)||0);
+  if(from===target){ el.textContent = target.toLocaleString(); _anim.set(el,target); return; }
+  const t0 = performance.now(), dur=220;
+  function step(now){
+    const k = Math.min(1,(now-t0)/dur);
+    const e = 1-Math.pow(1-k,3); // ease-out cubic
+    el.textContent = Math.round(from+(target-from)*e).toLocaleString();
+    if(k<1) requestAnimationFrame(step); else { el.textContent=target.toLocaleString(); }
+  }
+  _anim.set(el,target); requestAnimationFrame(step);
+}
+function setCounter(name,val){ document.querySelectorAll(`[data-counter="${name}"]`).forEach(el=>rollTo(el,val)); }
+function setKpi(name,val){ rollTo(document.querySelector(`[data-kpi="${name}"]`),val); }
+
+/* ─────────────────────────────────────────────────────────────────────
+   Particle flow canvas
+   ───────────────────────────────────────────────────────────────────── */
+const canvas = document.getElementById("flow");
+const ctx = canvas.getContext("2d");
+let stageX = [], trackY = 0, particles = [];
+const COL = { neutral:"#8B6B3E", steel:"#355C7D", green:"#5A9B6B", grey:"#5b5854", red:"#C0514A" };
+
+function measure(){
+  const theater = document.querySelector(".theater");
+  const r = theater.getBoundingClientRect();
+  canvas.width = r.width; canvas.height = r.height;
+  trackY = canvas.height/2 - 6;
+  stageX = [...document.querySelectorAll(".stage")].map(s=>{
+    const b = s.getBoundingClientRect();
+    return b.left - r.left + b.width/2;
+  });
+}
+window.addEventListener("resize", measure);
+
+function spawn(fromIdx, toIdx, color){
+  if(particles.length>500) return;             // hard cap
+  if(!stageX.length) measure();
+  particles.push({
+    x: stageX[fromIdx], target: toIdx, hop: fromIdx,
+    y: trackY + (Math.random()*30-15),
+    r: 2+Math.random()*1.6, color, life:1, pulse:0, exit:false,
+  });
+}
+function tierBurst(tier){
+  // colored pulse at the SCORE stage before exit
+  const color = tier==="A"?COL.neutral : tier==="B"?COL.steel : COL.grey;
+  if(!stageX.length) measure();
+  particles.push({ x:stageX[3], target:3, hop:3, y:trackY+(Math.random()*30-15),
+    r: tier==="A"?3.4:2.6, color, life:1, pulse: (tier==="A"||tier==="B")?1:0, exit:true });
+}
+
+function tick(){
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  // faint track line
+  if(stageX.length){
+    ctx.strokeStyle="rgba(42,42,42,.8)"; ctx.lineWidth=1;
+    ctx.beginPath(); ctx.moveTo(stageX[0],trackY); ctx.lineTo(stageX[3],trackY); ctx.stroke();
+  }
+  const running = S.status==="running";
+  for(let i=particles.length-1;i>=0;i--){
+    const p=particles[i];
+    const tx = p.exit ? canvas.width+20 : (stageX[Math.min(p.target,p.hop+1)] ?? stageX[p.target]);
+    const speed = running?2.6:1.2;
+    p.x += Math.sign(tx-p.x)*Math.min(speed, Math.abs(tx-p.x));
+    if(Math.abs(tx-p.x)<1.2){
+      if(p.exit){ p.life-=0.04; }
+      else if(p.hop < p.target){ p.hop++; }
+      else { p.exit=true; }
+    }
+    if(p.pulse>0){ p.pulse = Math.max(0,p.pulse-0.02); }
+    if(p.life<=0 || p.x>canvas.width+25){ particles.splice(i,1); continue; }
+    // glow
+    if(p.pulse>0){
+      ctx.beginPath(); ctx.fillStyle=p.color+"22";
+      ctx.arc(p.x,p.y,p.r+7*p.pulse,0,7); ctx.fill();
+    }
+    ctx.beginPath();
+    ctx.globalAlpha = Math.max(.25, p.life);
+    ctx.fillStyle = p.color;
+    ctx.arc(p.x,p.y,p.r,0,7); ctx.fill();
+    ctx.globalAlpha = 1;
+  }
+  requestAnimationFrame(tick);
+}
+
+/* ─────────────────────────────────────────────────────────────────────
+   Activity log (last 100, pause-on-hover, auto-scroll top)
+   ───────────────────────────────────────────────────────────────────── */
+const logEl = document.getElementById("log");
+let logPaused = false;
+logEl.addEventListener("mouseenter", ()=>{ logPaused=true; logEl.classList.add("paused"); });
+logEl.addEventListener("mouseleave", ()=>{ logPaused=false; logEl.classList.remove("paused"); });
+function ts(){ const d=new Date(); return d.toTimeString().slice(0,8); }
+function logLine(kind, msg, extra){
+  const row = document.createElement("div");
+  row.className = "ev "+kind+(extra?(" "+extra):"");
+  row.innerHTML = `<span class="t">${ts()}</span><span class="m">${esc(msg)}</span>`;
+  logEl.prepend(row);
+  while(logEl.childElementCount>100) logEl.removeChild(logEl.lastChild);
+  if(!logPaused) logEl.scrollTop = 0;
+}
+
+/* ─────────────────────────────────────────────────────────────────────
+   Stage hot/idle styling
+   ───────────────────────────────────────────────────────────────────── */
+const hotTimers = {};
+function heat(stageIdx){
+  const el = document.querySelector(`.stage[data-stage="${stageIdx}"]`);
+  if(!el) return;
+  el.classList.remove("idle"); el.classList.add("hot");
+  clearTimeout(hotTimers[stageIdx]);
+  hotTimers[stageIdx] = setTimeout(()=>el.classList.remove("hot"), 900);
+}
+function setIdleStages(idle){
+  document.querySelectorAll(".stage").forEach(s=>s.classList.toggle("idle", idle));
+}
+
+/* ─────────────────────────────────────────────────────────────────────
+   Status pill + uptime + control button enable state
+   ───────────────────────────────────────────────────────────────────── */
+function renderStatus(){
+  const pill = document.getElementById("pill");
+  pill.className = "pill" + (S.status==="running"?" running":S.status==="paused"?" paused":"");
+  pill.textContent = S.status.toUpperCase();
+  setIdleStages(S.status!=="running");
+  document.getElementById("btn-start").toggleAttribute("disabled", S.status==="running");
+  document.getElementById("btn-pause").toggleAttribute("disabled", S.status!=="running");
+  document.getElementById("btn-stop").toggleAttribute("disabled", S.status==="idle"||S.status==="stopped");
+}
+setInterval(()=>{
+  const u=document.getElementById("uptime");
+  if(S.status==="running" && S.startedAt){
+    const s=Math.floor(Date.now()/1000 - S.startedAt);
+    const h=String(Math.floor(s/3600)).padStart(2,"0");
+    const m=String(Math.floor(s%3600/60)).padStart(2,"0");
+    const ss=String(s%60).padStart(2,"0");
+    u.textContent = `↻ ${h}:${m}:${ss}`;
+  } else u.textContent="";
+}, 1000);
+
+/* ─────────────────────────────────────────────────────────────────────
+   Sources strip
+   ───────────────────────────────────────────────────────────────────── */
+const SRC_LABEL = { bbb:"BBB", state_license_FL:"FL License",
+  state_license_NC:"NC License", state_license_TX:"TX License" };
+function renderSources(){
+  const wrap = document.getElementById("sources");
+  const names = Object.keys(S.sources);
+  if(!names.length){ wrap.innerHTML = `<div class="src"><div class="top"><span class="nm">Awaiting start…</span></div><div class="bar"><i></i></div><div class="meta">no active sources</div></div>`; return; }
+  let maxFetched = 1;
+  names.forEach(n=>{ maxFetched = Math.max(maxFetched, S.sources[n].fetched||0); });
+  wrap.innerHTML = names.map(n=>{
+    const s = S.sources[n];
+    const f = s.fetched||0, p = s.parsed||0, fa = s.failed||0;
+    const pct = Math.min(100, Math.round((f/maxFetched)*100));
+    const lps = (s.leads_per_sec||0).toFixed(2);
+    return `<div class="src${BLOCKED.has(n)?' blocked':''}">
+      <div class="top"><span class="nm">${esc(SRC_LABEL[n]||n)}</span><span class="ct">${p.toLocaleString()}</span></div>
+      <div class="bar"><i style="width:${pct}%"></i></div>
+      <div class="meta">${f.toLocaleString()} fetched · ${fa} failed · ${lps}/s</div>
+    </div>`;
+  }).join("");
+}
+
+/* ─────────────────────────────────────────────────────────────────────
+   SSE handling
+   ───────────────────────────────────────────────────────────────────── */
+function applySnapshot(d){
+  S.status = d.status || "idle";
+  S.startedAt = d.started_at || null;
+  S.sources = d.sources || {};
+  S.total = d.leads_total || 0;
+  const t = d.by_tier || {};
+  S.tierA = t.A||0; S.tierB = t.B||0;
+  S.enrich = (d.enriched!=null)?d.enriched:S.enrich;
+  S.owners = d.owners!=null?d.owners:S.owners;
+  S.licensed = d.licensed!=null?d.licensed:S.licensed;
+  S.scrape = Math.max(S.scrape, S.total);          // collected ≈ total in DB
+  S.scored = Math.max(S.scored, S.tierA + S.tierB);
+  setCounter("scrape",S.scrape); setCounter("dedup",S.dedup);
+  setCounter("enrich",S.enrich); setCounter("scored",S.scored);
+  setCounter("tierA",S.tierA); setCounter("tierB",S.tierB);
+  setKpi("tierA",S.tierA); setKpi("tierB",S.tierB); setKpi("owners",S.owners);
+  setKpi("licensed",S.licensed); setKpi("total",S.total);
+  renderStatus(); renderSources();
+}
+
+function handleEvent(d){
+  const ev = d.event;
+  if(ev==="lead_collected"){
+    S.scrape++; setCounter("scrape",S.scrape);
+    heat(0); spawn(0,3,COL.neutral);
+    const loc = [d.city,d.state].filter(Boolean).join(", ");
+    logLine("source", `SCRAPE  ${d.company||"?"}${loc?"  — "+loc:""}  <${d.source||""}>`);
+  } else if(ev==="lead_merged"){
+    S.dedup++; setCounter("dedup",S.dedup);
+    heat(1); spawn(1,1,COL.grey);
+    logLine("dedup", `MERGE   ${d.company||"?"}  <${d.source||""}>`);
+  } else if(ev==="lead_enriched"){
+    S.enrich++; setCounter("enrich",S.enrich);
+    heat(2); spawn(2,3,COL.steel);
+    const r = d.rating!=null?`  ★${d.rating}`:"";
+    logLine("enrich", `ENRICH  ${d.company||"?"}  ${d.phone_type||""}${r}`);
+  } else if(ev==="lead_scored"){
+    S.scored++; setCounter("scored",S.scored);
+    const tier = d.tier||"skip";
+    if(tier==="A"){ S.tierA++; setCounter("tierA",S.tierA); setKpi("tierA",S.tierA); }
+    else if(tier==="B"){ S.tierB++; setCounter("tierB",S.tierB); setKpi("tierB",S.tierB); }
+    heat(3); tierBurst(tier);
+    const skip = (tier!=="A"&&tier!=="B");
+    logLine("score", `SCORE   ${d.company||"?"}  Tier ${tier}  R${d.reach||0}/S${d.signal||0}`, skip?"skip":"");
+  }
+}
+
+function connectSSE(){
+  const es = new EventSource("/api/events");
+  es.onmessage = (e)=>{
+    let d; try{ d=JSON.parse(e.data); }catch(_){ return; }
+    if(d.event) handleEvent(d); else applySnapshot(d);
+  };
+  es.onerror = ()=>{ /* EventSource auto-reconnects */ };
+}
+
+/* ─────────────────────────────────────────────────────────────────────
+   Controls
+   ───────────────────────────────────────────────────────────────────── */
+async function ctl(action){
+  try{
+    const r = await fetch("/api/"+action, {method:"POST"});
+    const j = await r.json().catch(()=>({}));
+    logLine("source", `CONTROL ${action.toUpperCase()} → ${JSON.stringify(j).slice(0,80)}`);
+    if(action==="start"){ S.status="running"; S.startedAt=Math.floor(Date.now()/1000); renderStatus(); refreshLeads(); }
+  }catch(err){ logLine("warn", `WARN    ${action} failed: ${err}`); }
+}
+
+/* ─────────────────────────────────────────────────────────────────────
+   Leads table
+   ───────────────────────────────────────────────────────────────────── */
+function srcList(r){
+  let all=[];
+  try{ all = JSON.parse(r.all_sources||"[]"); }catch(_){ all=[]; }
+  if(!Array.isArray(all)||!all.length) all = r.primary_source?[r.primary_source]:[];
+  return all;
+}
+function isMerged(r){ return srcList(r).length>1; }
+
+async function refreshLeads(){
+  try{
+    const r = await fetch("/api/leads?limit=300");
+    S.allLeads = await r.json();
+  }catch(_){ S.allLeads=[]; }
+  renderTable();
+}
+function renderTable(){
+  const tier = document.getElementById("f-tier").value;
+  const source = document.getElementById("f-source").value;
+  const st = document.getElementById("f-state").value.trim().toUpperCase();
+  const q = document.getElementById("f-search").value.trim().toLowerCase();
+  const needOwner = document.getElementById("f-owner").checked;
+  const needLic = document.getElementById("f-lic").checked;
+
+  const rows = S.allLeads.filter(r=>{
+    if(tier && r.tier!==tier) return false;
+    if(st && (r.state||"").toUpperCase().indexOf(st)!==0) return false;
+    if(q && !((r.company_name||"").toLowerCase().includes(q))) return false;
+    if(needOwner && !(r.owner_first||r.owner_last)) return false;
+    if(needLic && !r.license_number) return false;
+    if(source==="merged"){ if(!isMerged(r)) return false; }
+    else if(source){ if((r.primary_source||"")!==source) return false; }
+    return true;
+  });
+  document.getElementById("rowcount").textContent = rows.length+" shown";
+  const tb = document.getElementById("tbody");
+  tb.innerHTML = "";
+  rows.forEach(r=>{
+    const tr = document.createElement("tr");
+    tr.className = r.tier||"";
+    const owner = [r.owner_first,r.owner_last].filter(Boolean).join(" ");
+    const phone = r.phone_best || r.phone_biz || "";
+    const srcs = srcList(r).map(s=>SRC_LABEL[s]||s).join(", ");
+    const lic = r.license_number?`<span class="lic">✓ ${esc(r.license_number)}</span>`:"";
+    tr.innerHTML = `
+      <td>${esc(r.company_name||"")} <span class="viewlink">View ▾</span></td>
+      <td>${esc(owner)}</td>
+      <td class="num-c">${esc(phone)}</td>
+      <td class="${r.tier||''}"><span class="tier">${r.tier||"—"}</span></td>
+      <td class="num-c">${r.reachability_score??""}</td>
+      <td class="num-c">${r.signal_score??""}</td>
+      <td class="num-c">${r.review_count_best??""}</td>
+      <td class="num-c">${r.google_rating??""}</td>
+      <td>${lic}</td>
+      <td class="num-c">${esc(r.call_at_ist||"")}</td>
+      <td>${esc(r.state||"")}</td>
+      <td>${esc(srcs)}</td>`;
+    tr.onclick = ()=>toggleDetail(tr, r);
+    tb.appendChild(tr);
+  });
+}
+function toggleDetail(tr, r){
+  if(tr.nextElementSibling && tr.nextElementSibling.classList.contains("detail")){
+    tr.nextElementSibling.remove(); return;
+  }
+  const d = document.createElement("tr");
+  d.className="detail";
+  const td = document.createElement("td");
+  td.colSpan = 12;
+  td.innerHTML = `<pre>${esc(JSON.stringify(r,null,2))}</pre>`;
+  d.appendChild(td);
+  tr.after(d);
+}
+function esc(s){ return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+
+["f-tier","f-source","f-state","f-search","f-owner","f-lic"].forEach(id=>{
+  const el=document.getElementById(id);
+  el.addEventListener(el.type==="checkbox"||el.tagName==="SELECT"?"change":"input", renderTable);
+});
+
+/* ─────────────────────────────────────────────────────────────────────
+   Boot
+   ───────────────────────────────────────────────────────────────────── */
+measure();
+requestAnimationFrame(tick);
+connectSSE();
+refreshLeads();
+setInterval(refreshLeads, 15000); // keep the table fresh during a run
+</script>
+</body>
+</html>
