@@ -1,7 +1,11 @@
 # -*- coding: utf-8 -*-
 """Add owner name + designation to the fast_sweep deliverable, where BBB has one.
 
-BLOCKED_REASON (measured 2026-10-02, from the cloud egress)
+STATUS: works from the home connection, NOT from the cloud container.
+    Measured on a 50-row probe from the home machine 2026-10-02:
+    46 owners / 49 resolved = 94% hit rate, 1 transient challenge (2%).
+
+BLOCKED_REASON (measured 2026-10-02, from the cloud egress only)
     BBB serves /search pages 200 but hard-403s every /profile/ page with
     `cf-mitigated: challenge` and a "Just a moment..." interstitial. Verified
     four ways, all 403: bare curl_cffi GET; a warmed cffi.Session carrying the
@@ -65,7 +69,14 @@ IN_CSV = "data/out/fast_sweep_leads.csv"
 OUT_CSV = "data/out/fast_sweep_leads_owners.csv"
 DONE_FILE = "data/owner_enrich_done.txt"
 
-MAX_CHALLENGES = 25     # a challenged IP looks exactly like a broken parser
+# A challenged IP looks exactly like a broken parser, so the run has to stop
+# when BBB turns hostile -- but a low absolute cap is wrong for a 79k-row job.
+# Measured from a home connection 2026-10-02: ~2% of profiles return a
+# challenge transiently while 94% yield an owner, so an absolute cap of 25
+# halts a healthy run after ~1,250 rows. Stop on the RATE instead, with a floor
+# so a short probe cannot trip it.
+CHALLENGE_FLOOR = 100   # need this many challenges before the rate can stop us
+CHALLENGE_RATE = 0.5    # ...and they must exceed this share of attempts
 
 _stop = threading.Event()
 _lock = threading.Lock()
@@ -133,7 +144,7 @@ def main():
         writer.writeheader()
     ledger = open(DONE_FILE, "a", encoding="utf-8")
 
-    counts = {"done": 0, "owner": 0, "none": 0, "blocked": 0}
+    counts = {"done": 0, "owner": 0, "none": 0, "blocked": 0, "attempts": 0}
     t0 = time.time()
 
     def work(row):
@@ -141,11 +152,17 @@ def main():
             return
         first, last, desig, status = owner_of(row["bbb_url"])
         with _lock:
+            counts["attempts"] += 1
             if status == "blocked":
                 counts["blocked"] += 1
-                if counts["blocked"] >= MAX_CHALLENGES and not _stop.is_set():
-                    print("\nSTOP - %d Cloudflare challenges. See BLOCKED_REASON "
-                          "in this module." % counts["blocked"])
+                # Challenged rows are NOT ledgered, so a later run retries them.
+                if (counts["blocked"] >= CHALLENGE_FLOOR
+                        and counts["blocked"] > CHALLENGE_RATE * counts["attempts"]
+                        and not _stop.is_set()):
+                    print("\nSTOP - %d challenges in %d attempts (%.0f%%). BBB is "
+                          "refusing this IP; see BLOCKED_REASON in this module."
+                          % (counts["blocked"], counts["attempts"],
+                             100.0 * counts["blocked"] / counts["attempts"]))
                     _stop.set()
                 return
             row = dict(row)
@@ -176,9 +193,10 @@ def main():
     print("\nresolved        %d" % counts["done"])
     print("owner found     %d" % counts["owner"])
     print("no owner listed %d" % counts["none"])
-    print("challenged      %d" % counts["blocked"])
+    print("challenged      %d  (retry by re-running; they are not ledgered)"
+          % counts["blocked"])
     print("output          %s" % OUT_CSV)
-    return 1 if counts["blocked"] >= MAX_CHALLENGES else 0
+    return 1 if _stop.is_set() else 0
 
 
 if __name__ == "__main__":
