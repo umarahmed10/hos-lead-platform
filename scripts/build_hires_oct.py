@@ -46,7 +46,9 @@ import re
 
 from openpyxl import load_workbook
 
+from scoring.niche import is_in_niche
 from scripts import hos_sheet
+from scripts.cull_offniche import cull_label, slugify
 
 OUT_DIR = os.path.join("data", "out", "sheets_oct")
 MASTER = os.path.join("data", "out", "master_sheet.csv")
@@ -97,16 +99,42 @@ def load_config():
     return market, rules, geo
 
 
-def _read(path, phone_field, mapper, keep, assigned, pool):
+def in_niche(rec):
+    """Two gates, and the corpus needs both.
+
+    scoring/niche.py runs inside fast_sweep at collection time, so it only ever
+    saw the 79,169 new leads. The 32,952-lead corpus predates it and arrives
+    unfiltered -- that is where the landscapers, janitors and concrete crews
+    came from. Both gates run here so neither source gets a free pass.
+
+    Category is judged on the LEADING entry only. Matching anywhere was tried
+    before and culled 1,551 rows including general contractors, the
+    best-converting segment; restricting it to the leading category took that
+    to 306.
+    """
+    if cull_label(rec.get("Company")):
+        return False
+    blob = rec.get("_category") or rec.get("_categories") or ""
+    lead = str(blob).split(",")[0]
+    slug = slugify(lead)
+    return is_in_niche(slug) if slug else False
+
+
+def _read(path, phone_field, mapper, keep, assigned, pool, counts):
     with open(path, newline="", encoding="utf-8") as f:
         for r in csv.DictReader(f):
             d = digits(r.get(phone_field))
             if len(d) != 10 or d not in keep or d in assigned or d in pool:
                 continue
-            pool[d] = mapper(r)
+            rec = mapper(r)
+            if not in_niche(rec):
+                counts["off_niche"] += 1
+                continue
+            pool[d] = rec
 
 
-def load_pool(keep_path, assigned):
+def load_pool(keep_path, assigned, counts=None):
+    counts = counts if counts is not None else collections.Counter()
     keep = {}
     with open(keep_path, newline="", encoding="utf-8") as f:
         for r in csv.DictReader(f):
@@ -142,8 +170,8 @@ def load_pool(keep_path, assigned):
                 "_accredited": r.get("bbb_accredited") or "",
                 "_designation": r.get("designation") or ""}
 
-    _read(OWNERS, "phone_biz", from_new, keep, assigned, pool)
-    _read(CORPUS, "phone_normalized", from_corpus, keep, assigned, pool)
+    _read(OWNERS, "phone_biz", from_new, keep, assigned, pool, counts)
+    _read(CORPUS, "phone_normalized", from_corpus, keep, assigned, pool, counts)
 
     for d, rec in pool.items():
         ptype, reviews = keep[d]
@@ -173,8 +201,10 @@ def main():
     with open(ASSIGNED, encoding="utf-8") as f:
         assigned = {line.strip() for line in f if line.strip()}
 
-    pool = load_pool(MASTER, assigned)
-    parked_pool = load_pool(PARKED_CSV, assigned)
+    counts = collections.Counter()
+    pool = load_pool(MASTER, assigned, counts)
+    parked_pool = load_pool(PARKED_CSV, assigned, counts)
+    print("rejected as off-niche      {:,}".format(counts["off_niche"]))
 
     windows = {}
     byc = collections.defaultdict(collections.Counter)
