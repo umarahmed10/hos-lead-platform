@@ -40,6 +40,7 @@ Output shape is the Apps Script's contract -- see scripts/hos_sheet.py.
     python -m scripts.build_hires_oct
 """
 import collections
+import glob
 import csv
 import os
 import re
@@ -73,6 +74,24 @@ WAT_CALLER = "Christina"
 
 def digits(s):
     return re.sub(r"\D", "", str(s or ""))[-10:]
+
+
+# Non-geographic NPAs. These have no timezone, so npa_timezone falls back to
+# the Eastern default and they land in the Eastern/Central pool looking like
+# ordinary leads -- 581 of them did. Two reasons they do not belong in a dial
+# list: the call window is meaningless (a toll-free number is answered from
+# wherever the company routes it, not from a local business morning), and the
+# number itself is a switchboard or IVR rather than the line an owner picks
+# up. They also break the >=10-per-area-code rule's purpose, since "area code
+# 888" is not a region a caller ID should match.
+NON_GEOGRAPHIC_NPA = {
+    "800", "833", "844", "855", "866", "877", "888",   # toll-free
+    "900",                                             # premium rate
+    "500", "521", "522", "523", "524", "525", "526",   # personal communications
+    "527", "528", "529", "533", "544", "566", "577",
+    "588",
+    "700", "710",                                      # special services
+}
 
 
 def load_config():
@@ -125,6 +144,9 @@ def _read(path, phone_field, mapper, keep, assigned, pool, counts):
         for r in csv.DictReader(f):
             d = digits(r.get(phone_field))
             if len(d) != 10 or d not in keep or d in assigned or d in pool:
+                continue
+            if d[:3] in NON_GEOGRAPHIC_NPA:
+                counts["non_geographic"] += 1
                 continue
             rec = mapper(r)
             if not in_niche(rec):
@@ -201,10 +223,29 @@ def main():
     with open(ASSIGNED, encoding="utf-8") as f:
         assigned = {line.strip() for line in f if line.strip()}
 
+    # SMS batches already handed over are immovable: those contacts are in
+    # GoHighLevel and may already have been texted. A rebuild shifts which
+    # leads land in which sheet -- the toll-free fix moved 113 of Umar's rows
+    # onto numbers batch 1 already owned -- so without this a caller ends up
+    # cold-calling someone the SMS campaign has. The sheets yield to the
+    # batches, never the other way round.
+    sms_issued = set()
+    for p in sorted(glob.glob(os.path.join(OUT_DIR, "*SMS*.csv"))):
+        with open(p, newline="", encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                d = digits(r.get("phone"))
+                if len(d) == 10:
+                    sms_issued.add(d)
+    if sms_issued:
+        print("excluding {:,} numbers already issued to SMS".format(
+            len(sms_issued)))
+        assigned |= sms_issued
+
     counts = collections.Counter()
     pool = load_pool(MASTER, assigned, counts)
     parked_pool = load_pool(PARKED_CSV, assigned, counts)
     print("rejected as off-niche      {:,}".format(counts["off_niche"]))
+    print("rejected, non-geographic   {:,}".format(counts["non_geographic"]))
 
     windows = {}
     byc = collections.defaultdict(collections.Counter)
@@ -271,8 +312,12 @@ def main():
     sms = [r for d, r in pool.items()
            if d not in taken and r["_ptype"] == "mobile"]
     sms.sort(key=lambda r: (r["ST"], r["Area Code"], r["Company"]))
-    print("\nSMS pool available {:,}".format(len(sms)))
-    write_ghl(sms[:SMS_TARGET], os.path.join(OUT_DIR, "HOS - GHL SMS - 8000.csv"))
+    # Deliberately does NOT write an SMS file. Batch 1 is already imported into
+    # GoHighLevel, and regenerating it from a changed pool silently swaps the
+    # numbers underneath a campaign that is running. New batches come from
+    # scripts.build_sms_batch, which excludes everything already issued.
+    print("\nSMS pool still available {:,}".format(len(sms)))
+    print("SMS batches not regenerated -- use scripts.build_sms_batch")
 
 
 def write_ghl(rows, path):
