@@ -48,6 +48,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import config  # noqa: E402
 from core import npa_timezone  # noqa: E402
 from scoring.niche import is_in_niche  # noqa: E402
+from scripts.clean_names import clean  # noqa: E402
 
 IMPERSONATE = ["chrome124", "chrome120", "chrome116", "edge101"]
 _LD = re.compile(r'"itemListElement":\s*(\[.*?\])\s*\}', re.S)
@@ -137,9 +138,13 @@ def parse(items, term, search_city):
         if not city or len(state) != 2:
             continue
         rows.append({
-            "company_name": (it.get("name") or "").strip(),
+            # BBB wraps whatever matched the query in <em> inside the JSON-LD
+            # too, so a name from a "Kitchen Remodel" search arrives as
+            # "Tops <em>Kitchen</em> <em>Cabinet</em> & Granite, LLC".
+            # Harvesting it verbatim put markup in 8.3% of names.
+            "company_name": clean((it.get("name") or "").strip()),
             "phone_biz": phone,
-            "city": city,
+            "city": clean(city),
             "state": state,
             "call_at_ist": npa_timezone.get_call_window(phone),
             "zip": (addr.get("postalCode") or "").strip(),
