@@ -286,7 +286,7 @@ def write_ghl(rows, path):
     too. Channel-specific suppression is a tag plus a workflow.
     """
     cols = ["first_name", "last_name", "company_name", "phone", "email",
-            "city", "state", "postal_code", "country", "tags"]
+            "city", "state", "postal_code", "country"]
     with open(path, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(cols)
@@ -295,8 +295,7 @@ def write_ghl(rows, path):
             w.writerow([parts[0] if parts else "",
                         parts[1] if len(parts) > 1 else "",
                         r["Company"], "+1" + r["Phone"], "",
-                        r["City"], r["ST"], "", "US",
-                        "cold-sms-oct,flooring-remodel"])
+                        r["City"], r["ST"], "", "US"])
     size = os.path.getsize(path)
     print("wrote {}  ({:,} rows, {:.1f} MB)".format(path, len(rows), size / 1e6))
     assert len(rows) <= 10_000 and size < 20e6
