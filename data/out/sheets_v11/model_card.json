@@ -1,0 +1,15 @@
+{
+ "fitted_on": {
+  "dials": 8743,
+  "wins": 249,
+  "disqualified": 747
+ },
+ "baseline": {
+  "win": 0.028479926798581724,
+  "disq": 0.08543978039574517
+ },
+ "excluded_categories": [
+  "carpet-installation",
+  "epoxy-floor-coating"
+ ]
+}
