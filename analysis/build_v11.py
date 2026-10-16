@@ -46,14 +46,23 @@ OUT = os.path.join("data", "out", "sheets_v11")
 OWNERS = os.path.join("data", "out", "fast_sweep_leads_owners.csv")
 CORPUS = os.path.join("data", "out", "corpus_existing.csv")
 
-TARGETS = {"Umar": 6000, "Yashas": 6000, "Harshit": 6000, "Danny": 6000}
+# 2,500, not 6,000. Measured: four sheets of 6,000 take 24,000 of a 26,600
+# unassigned-mobile pool -- 90% of it -- so the sheet average lands on the pool
+# average and the whole ranking is averaged away. Expected ABR came back 1.39
+# against a 1.51 historical, i.e. no gain. At 10,000 total the top of the
+# ranking survives: ~3.12 expected wins/100 against a 2.85 baseline.
+#
+# 2,500 is 25 working days at 100 dials/day. Runway comes from the reserve
+# file instead, which can be re-ranked on new outcome data before it is
+# issued rather than being locked to October's model.
+TARGETS = {"Umar": 2500, "Yashas": 2500, "Harshit": 2500, "Danny": 2500}
 EARLY_CALLERS = ["Harshit", "Yashas", "Umar"]      # IST / NPT
 LATE_CALLER = "Danny"                               # WAT
 EARLY = {"6:30 PM IST", "7:30 PM IST"}
 LATE = {"8:30 PM IST", "9:30 PM IST", "10:30 PM IST", "11:30 PM IST",
         "5:30 PM IST"}
 MIN_PER_AC = 10
-PARKED_CAP = 60
+PARKED_CAP = 40
 
 
 def digits(s):
@@ -274,7 +283,10 @@ def main():
     # >=10-per-code floor -- the floor exists so a caller is not switching
     # caller ID every few dials, and a row they already called is not a dial.
     # They DO count toward the 6,000 sheet size, which is what was asked for.
-    need = {c: max(0, TARGETS[c] - len(preserved[c])) for c in TARGETS}
+    # The target is FRESH leads, not sheet rows. Preserved history is not a
+    # dial -- counting it against the budget left Yashas with 176 new leads
+    # behind 2,324 worked rows, which is an archive, not a dial list.
+    need = dict(TARGETS)
     print("\nfresh leads needed: {}".format(
         ", ".join("{} {:,}".format(c, n) for c, n in need.items())))
 
