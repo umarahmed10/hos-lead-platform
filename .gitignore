@@ -12,3 +12,5 @@ data/phone_verify_runs/
 logs/
 __pycache__/
 *.pyc
+data/out/niches/
+data/out/sheets_*/

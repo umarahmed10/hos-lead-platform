@@ -1,0 +1,26 @@
+{
+  "slug": "basement",
+  "label": "Basement finishing and remodeling",
+  "terms": [
+    "basement finishing",
+    "basement remodeling",
+    "basement remodel",
+    "basement renovation",
+    "basement bathroom"
+  ],
+  "rejected_terms": {
+    "basement contractors": "57% in-niche; pulls foundation-contractors and roofers",
+    "basement waterproofing": "17% in-niche; foundation/plumbing/roofing, a different trade",
+    "finished basement": "100% precise but 3 results across 5 markets -- no volume"
+  },
+  "veto_slug_tokens": ["waterproof", "foundation", "egress", "crawl-space",
+                       "sump", "mold", "radon"],
+  "probe": {
+    "date": "2026-10-26",
+    "markets": ["Atlanta GA", "Dallas TX", "Columbus OH", "Denver CO", "Chicago IL"],
+    "in_niche_pct": {"basement finishing": 81, "basement bathroom": 81,
+                     "basement renovation": 80, "basement remodeling": 79,
+                     "basement remodel": 77},
+    "note": "BBB has no basement primary category at volume -- only 1-6% of returns carry a basement slug. The population is general contractors and remodelers whose profile mentions basements. That is what 'does basement finishing' can mean on this source."
+  }
+}

@@ -190,7 +190,8 @@ def _style_header(ws, widths):
         ws.column_dimensions[CL(i)].width = w
 
 
-def write_workbook(path, caller, rows, parked, market_rows, rules_rows):
+def write_workbook(path, caller, rows, parked, market_rows, rules_rows,
+                   extra_tabs=None):
     """One workbook, in the order the Apps Script expects to find things."""
     wb = Workbook()
 
@@ -261,6 +262,16 @@ def write_workbook(path, caller, rows, parked, market_rows, rules_rows):
                    collections.Counter(x["City"] for x in g).most_common(1)[0][0],
                    len(g), pbyc.get(code, 0), g[0]["Call At"]])
     _style_header(ap, [11, 6, 22, 8, 8, 16])
+
+    # Optional extra tabs. The Apps Script addresses its tabs by name and
+    # ignores any it does not know, so this cannot break the contract -- it is
+    # the only safe place to carry per-lead provenance that does not fit the
+    # fixed 14-column Active Leads header.
+    for title, trows in (extra_tabs or {}).items():
+        xt = wb.create_sheet(title[:31])
+        for row in trows:
+            xt.append(list(row))
+        _style_header(xt, [18, 40, 24, 18])
 
     wb.save(path)
     return {"active": len(rows), "parked": len(parked)}
