@@ -198,6 +198,11 @@ def main():
                          "quarter are mobiles that ported. Roughly doubles the "
                          "dialable pool. Off by default because the corpus was "
                          "split on the mobile-preferred rule.")
+    ap.add_argument("--parked-per-code", type=int, default=PARKED_PER_CODE_CAP,
+                    help="cap on benched landlines per area code. The default "
+                         "keeps a bench browsable next to a big Active Leads "
+                         "tab; raise it when the dialable pool is small and "
+                         "the bench is the runway.")
     ap.add_argument("--windows", choices=["all", "early"], default="all",
                     help="early = 6:30/7:30 PM IST only (Eastern+Central). "
                          "all = every window, so Mountain and Pacific rows "
@@ -311,7 +316,7 @@ def main():
     percode = collections.Counter()
     for rec in sorted(parked.values(), key=lambda r: -r["_v11"]):
         who = owners.get(rec["Area Code"])
-        if who and percode[rec["Area Code"]] < PARKED_PER_CODE_CAP:
+        if who and percode[rec["Area Code"]] < args.parked_per_code:
             benches[who].append(rec)
             percode[rec["Area Code"]] += 1
 
@@ -359,6 +364,22 @@ def main():
         w.writeheader()
         w.writerows(leftover)
     print("\nreserve   {:,} dialable, unallocated -> {}".format(len(leftover), res))
+
+    # Landlines whose area code no caller owns. They cannot go on a bench --
+    # a bench belongs to the caller holding that code -- but they are real
+    # in-niche businesses and dropping them silently is not an option.
+    benched = {r["Phone"] for who in callers for r in benches[who]}
+    lspill = [r for r in parked.values() if r["Phone"] not in benched]
+    lspill.sort(key=lambda r: -r["_v11"])
+    if lspill:
+        lres = os.path.join(out, args.slug + "_landline_reserve.csv")
+        with open(lres, "w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=cols, extrasaction="ignore")
+            w.writeheader()
+            w.writerows(lspill)
+        print("landline  {:,} parked in codes no caller owns -> {}".format(
+            len(lspill), lres))
+
     print("baseline  {:.2f} wins/100 historical; these sheets project {:.2f}"
           .format(model["baseline"]["win"] * 100,
                   sum(r["_v11"] for who in callers for r in sheets[who])
