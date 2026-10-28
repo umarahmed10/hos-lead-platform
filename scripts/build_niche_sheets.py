@@ -61,19 +61,36 @@ def digits(s):
     return re.sub(r"\D", "", str(s or ""))[-10:]
 
 
-def blocked_phones():
-    """Phones that must not appear in a new sheet, with the reason."""
+def blocked_phones(release=()):
+    """Phones that must not appear in a new sheet, with the reason.
+
+    `release` names callers who have stopped working. A lead sitting unworked
+    in a sheet nobody opens is held by nobody, so it goes back in the pool. A
+    lead they actually DIALLED stays blocked regardless -- the business was
+    called, and calling it again because the caller quit is how a business
+    starts telling people it gets called twice.
+    """
+    release = set(release)
     out = {}
+    dialled = set()
     csv.field_size_limit(10 ** 7)
     with open(SCORED, newline="", encoding="utf-8") as f:
         for r in csv.DictReader(f):
             if r["called"] == "yes":
                 out[r["phone"]] = "called by " + (r["called_by"] or "?")
-            elif r["assigned_to"]:
+                dialled.add(r["phone"])
+            elif r["assigned_to"] and r["assigned_to"] not in release:
                 out[r["phone"]] = "in " + r["assigned_to"] + "'s sheet"
     # the live sheets are the authority on who is holding what
     ev, appts, leads, counts = build_events()
+    for e in ev:
+        if not e["desk_screen"]:
+            dialled.add(e["phone"])
+            out.setdefault(e["phone"], "called by " + e["caller"])
     for ph, a in leads.items():
+        if a["src_caller"] in release and ph not in dialled:
+            out.pop(ph, None)
+            continue
         out.setdefault(ph, "in " + a["src_caller"] + "'s sheet")
     return out
 
@@ -198,6 +215,10 @@ def main():
                          "quarter are mobiles that ported. Roughly doubles the "
                          "dialable pool. Off by default because the corpus was "
                          "split on the mobile-preferred rule.")
+    ap.add_argument("--release", default="",
+                    help="comma-separated callers who have STOPPED working. "
+                         "Their unworked leads return to the pool; anything "
+                         "they actually dialled stays excluded.")
     ap.add_argument("--parked-per-code", type=int, default=PARKED_PER_CODE_CAP,
                     help="cap on benched landlines per area code. The default "
                          "keeps a bench browsable next to a big Active Leads "
@@ -217,7 +238,10 @@ def main():
 
     ptypes = phone_types()
     tbl = nanpa_table()
-    blocked = blocked_phones()
+    release = [c.strip() for c in args.release.split(",") if c.strip()]
+    if release:
+        print("released (stopped working): {}".format(", ".join(release)))
+    blocked = blocked_phones(release)
     print("blocked (called or already assigned): {:,}".format(len(blocked)))
     print("")
     print("niche sources:")
